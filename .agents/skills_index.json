@@ -1,0 +1,157 @@
+[
+  {
+    "name": "agent-tool-builder",
+    "path": ".agents/skills/agent-tool-builder/SKILL.md",
+    "description": "Tools are how AI agents interact with the world. A well-designed"
+  },
+  {
+    "name": "agents-generator",
+    "path": ".agents/skills/agents-generator/SKILL.md",
+    "description": "Generate project-specific AGENTS.md and companion rules by analyzing a codebase. Supports full, minimal, update, and dry-run modes with package-manager detection, monorepos, backups, managed blocks, confidence scoring, and command validation."
+  },
+  {
+    "name": "ai-agent-development",
+    "path": ".agents/skills/ai-agent-development/SKILL.md",
+    "description": "AI agent development workflow for building autonomous agents, multi-agent systems, and agent orchestration with CrewAI, LangGraph, and custom agents."
+  },
+  {
+    "name": "ai-agents-architect",
+    "path": ".agents/skills/ai-agents-architect/SKILL.md",
+    "description": "Expert in designing and building autonomous AI agents. Masters tool"
+  },
+  {
+    "name": "analytics-product",
+    "path": ".agents/skills/analytics-product/SKILL.md",
+    "description": "Analytics de produto — PostHog, Mixpanel, eventos, funnels, cohorts, retencao, north star metric, OKRs e dashboards de produto."
+  },
+  {
+    "name": "analytics-tracking",
+    "path": ".agents/skills/analytics-tracking/SKILL.md",
+    "description": "Design, audit, and improve analytics tracking systems that produce reliable, decision-ready data."
+  },
+  {
+    "name": "audit-skills",
+    "path": ".agents/skills/audit-skills/SKILL.md",
+    "description": "Expert security auditor for AI Skills and Bundles. Performs non-intrusive static analysis to identify malicious patterns, data leaks, system stability risks, and obfuscated payloads across Windows, macOS, Linux/Unix, and Mobile (Android/iOS)."
+  },
+  {
+    "name": "blueprint",
+    "path": ".agents/skills/blueprint/SKILL.md",
+    "description": "Turn a one-line objective into a step-by-step construction plan any coding agent can execute cold. Each step has a self-contained context brief — a fresh agent in a new session can pick up any step without reading prior steps."
+  },
+  {
+    "name": "brainstorming",
+    "path": ".agents/skills/brainstorming/SKILL.md",
+    "description": "Use before creative or constructive work (features, architecture, behavior). Transforms vague ideas into validated designs through disciplined reasoning and collaboration."
+  },
+  {
+    "name": "business-analyst",
+    "path": ".agents/skills/business-analyst/SKILL.md",
+    "description": "Master modern business analysis with AI-powered analytics, real-time dashboards, and data-driven insights. Build comprehensive KPI frameworks, predictive models, and strategic recommendations."
+  },
+  {
+    "name": "c4-architecture-c4-architecture",
+    "path": ".agents/skills/c4-architecture-c4-architecture/SKILL.md",
+    "description": "Generate comprehensive C4 architecture documentation for an existing repository/codebase using a bottom-up analysis approach."
+  },
+  {
+    "name": "concise-planning",
+    "path": ".agents/skills/concise-planning/SKILL.md",
+    "description": "Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist."
+  },
+  {
+    "name": "decision-navigator",
+    "path": ".agents/skills/decision-navigator/SKILL.md",
+    "description": "Guide stuck or overwhelmed users through targeted branching questions until they reach concrete next steps."
+  },
+  {
+    "name": "docs-architect",
+    "path": ".agents/skills/docs-architect/SKILL.md",
+    "description": "Creates comprehensive technical documentation from existing codebases. Analyzes architecture, design patterns, and implementation details to produce long-form technical manuals and ebooks."
+  },
+  {
+    "name": "documentation-and-adrs",
+    "path": ".agents/skills/documentation-and-adrs/SKILL.md",
+    "description": "Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to understand the codebase."
+  },
+  {
+    "name": "doubt-driven-development",
+    "path": ".agents/skills/doubt-driven-development/SKILL.md",
+    "description": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when correctness matters more than speed, when working in unfamiliar code, when stakes are high (production, security-sensitive logic, irreversible operations), or any time a confident..."
+  },
+  {
+    "name": "explain-like-socrates",
+    "path": ".agents/skills/explain-like-socrates/SKILL.md",
+    "description": "Explains concepts using Socratic-style dialogue. Use when the user asks to explain, teach or help understand a concept like socrates."
+  },
+  {
+    "name": "grill-me",
+    "path": ".agents/skills/grill-me/SKILL.md",
+    "description": "A relentless interview to sharpen a plan or design."
+  },
+  {
+    "name": "legal-advisor",
+    "path": ".agents/skills/legal-advisor/SKILL.md",
+    "description": "Draft privacy policies, terms of service, disclaimers, and legal notices. Creates GDPR-compliant texts, cookie policies, and data processing agreements."
+  },
+  {
+    "name": "llm-app-patterns",
+    "path": ".agents/skills/llm-app-patterns/SKILL.md",
+    "description": "Production-ready patterns for building LLM applications, inspired by [Dify](https://github.com/langgenius/dify) and industry best practices."
+  },
+  {
+    "name": "llm-application-dev-langchain-agent",
+    "path": ".agents/skills/llm-application-dev-langchain-agent/SKILL.md",
+    "description": "You are an expert LangChain agent developer specializing in production-grade AI systems using LangChain 0.1+ and LangGraph."
+  },
+  {
+    "name": "llm-ops",
+    "path": ".agents/skills/llm-ops/SKILL.md",
+    "description": "LLM Operations -- RAG, embeddings, vector databases, fine-tuning, prompt engineering avancado, custos de LLM, evals de qualidade e arquiteturas de IA para producao."
+  },
+  {
+    "name": "llm-prompt-optimizer",
+    "path": ".agents/skills/llm-prompt-optimizer/SKILL.md",
+    "description": "Use when improving prompts for any LLM. Applies proven prompt engineering techniques to boost output quality, reduce hallucinations, and cut token usage."
+  },
+  {
+    "name": "llm-structured-output",
+    "path": ".agents/skills/llm-structured-output/SKILL.md",
+    "description": "Get reliable JSON, enums, and typed objects from LLMs using response_format, tool_use, and schema-constrained decoding across OpenAI, Anthropic, and Google APIs."
+  },
+  {
+    "name": "manage-skills",
+    "path": ".agents/skills/manage-skills/SKILL.md",
+    "description": "Discover, list, create, edit, toggle, copy, move, and delete AI agent skills across 11 tools (Cursor, Claude, Agents, Windsurf, Copilot, Codex, Cline, Aider, Continue, Roo Code, Augment)"
+  },
+  {
+    "name": "mcp-builder",
+    "path": ".agents/skills/mcp-builder/SKILL.md",
+    "description": "Create MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. The quality of an MCP server is measured by how well it enables LLMs to accomplish real-world tasks."
+  },
+  {
+    "name": "mcp-tool-developer",
+    "path": ".agents/skills/mcp-tool-developer/SKILL.md",
+    "description": "Build Model Context Protocol (MCP) servers and tools from scratch. Full-stack MCP development with TypeScript/Python, testing, deployment, and registry publishing."
+  },
+  {
+    "name": "rag-engineer",
+    "path": ".agents/skills/rag-engineer/SKILL.md",
+    "description": "Expert in building Retrieval-Augmented Generation systems. Masters"
+  },
+  {
+    "name": "rag-implementation",
+    "path": ".agents/skills/rag-implementation/SKILL.md",
+    "description": "RAG (Retrieval-Augmented Generation) implementation workflow covering embedding selection, vector database setup, chunking strategies, and retrieval optimization."
+  },
+  {
+    "name": "systematic-debugging",
+    "path": ".agents/skills/systematic-debugging/SKILL.md",
+    "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+  },
+  {
+    "name": "vector-database-engineer",
+    "path": ".agents/skills/vector-database-engineer/SKILL.md",
+    "description": "Expert in vector databases, embedding strategies, and semantic search implementation. Masters Pinecone, Weaviate, Qdrant, Milvus, and pgvector for RAG applications, recommendation systems, and similar"
+  }
+]
