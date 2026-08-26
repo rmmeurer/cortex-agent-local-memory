@@ -1,7 +1,7 @@
 ---
 project: Escritório Virtual Filtroamb
 task: Documento de Requisitos do Produto (PRD)
-version: 1.1.0
+version: 1.2.0
 author: Rodrigo Machado Meurer
 requester: Denilson de Souza e Graziela de Souza
 sector: Administrativo / Frota / Tecnologia
@@ -13,7 +13,7 @@ status: Aprovado para Planejamento
 # Documento de Requisitos do Produto (PRD)
 ## Escritório Virtual Filtroamb (EVF)
 
-> **Versão:** 1.1.0 | **Data:** 25/08/2026 | **Status:** Especificação Oficial de Produto  
+> **Versão:** 1.2.0 | **Data:** 26/08/2026 | **Status:** Especificação Oficial de Produto  
 > **Líder Técnico:** Nilson Gama | **Patrocinadores:** Denilson de Souza e Graziela de Souza
 
 ---
@@ -243,10 +243,13 @@ mindmap
 #### RF-07.3 — Filtroamb Copilot & Protocolo MCP
 - **Interface Conversacional:** Assistente inteligente acessível no App e Web Admin onde o colaborador perguntará dúvidas e receberá respostas precisas citando a fonte oficial do documento.
 - **Conectores MCP (Model Context Protocol):**
-  - `MCP Localhost Sequential Thinking`: Capacidades cognitivas de reflexão encadeada e busca semântica vetorial locais (Configurado).
   - `MCP Jira`: Leitura e escrita de tarefas e backlog (Configurado).
-  - `MCP ERP (Vision)`: Integração com ERP corporativo (A implementar — desenvolvido pelo Jairo).
-  - `MCP Supabase` & `MCP N8N`: Conectores de banco e automações (A implementar).
+  - `MCP Localhost Sequential Thinking`: Capacidades cognitivas de reflexão encadeada e busca semântica vetorial locais (Configurado no Gemini CLI; registrado em `.mcp.json` para o Claude Code).
+  - `MCP ERP (Vision)`: Integração com ERP corporativo — **já construído pelo Jairo e confirmado como o conector oficial**. Configurado hoje apenas no Gemini CLI; requer auditoria de segurança, documentação e versão para o Claude Code antes do acoplamento (BACKLOG INT-03).
+  - `MCP Supabase` & `MCP n8n`: Conectores de banco e automações (A implementar — BACKLOG INT-01 e INT-02).
+
+> **Governança de credenciais:** nenhum conector MCP deve armazenar segredos em texto puro em arquivo de
+> configuração. Ver `AGENTS.md` e a tarefa GOV-03 do `BACKLOG.md`.
 
 ---
 
@@ -429,9 +432,9 @@ gantt
     title Cronograma de Rollout - EVF
     dateFormat  YYYY-MM-DD
     section Sprint 1-2: Fundação & Frota MVP
-    Supabase Schema + Auth RLS           :done, sp1, 2026-09-01, 10d
-    App Mobile: Checklist & Portaria     :active, sp2, 2026-09-11, 15d
-    Web Admin: Painel Frota & Oficinas   :active, sp3, 2026-09-11, 15d
+    Supabase Schema + Auth RLS           :sp1, 2026-09-01, 10d
+    App Mobile: Checklist & Portaria     :sp2, 2026-09-11, 15d
+    Web Admin: Painel Frota & Oficinas   :sp3, 2026-09-11, 15d
     POPs & Documentos                    :sp4, 2026-09-26, 10d
     section Sprint 3-4: Conectividade & Estoque
     Conector Sascar Telemetria           :sp5, 2026-10-06, 12d
@@ -446,9 +449,35 @@ gantt
 
 ---
 
+> [!WARNING]
+> **Este cronograma ainda não está validado e depende de três pré-condições.**
+>
+> 1. **Validação com os solicitantes** — o sequenciamento das fases não foi aprovado por Denilson e Graziela
+>    (BACKLOG GP-08), e depende do fechamento do Escopo Inicial (GP-06).
+> 2. **Bloqueadores de implementação** — o README §7.3 determina que a estratégia de ambientes, o versionamento
+>    de banco e o pipeline de CI/CD sejam definidos **antes** do início da implementação (BACKLOG INF-01,
+>    INF-02, INF-03). A Sprint 1 não deve começar antes disso.
+> 3. **Descomissionamento do EXP** — a barra `sp6` parte de 18/10/2026, mas o diagnóstico que sustentaria esse
+>    prazo ainda não foi feito (BACKLOG REQ-06). É a maior fonte de escopo desconhecido do projeto: ou o
+>    diagnóstico é priorizado, ou a data sai do cronograma até que exista.
+>
+> Nenhuma linha de código foi escrita até o momento (README §15).
+
+---
+
 ## 10. Documentos e Referências de Engenharia
 
 - [README.md](README.md) — Visão Geral do Repositório e Índice Mestre
+- [BACKLOG.md](BACKLOG.md) — Backlog de pendências, com IDs rastreáveis ao Jira e critérios de aceite
 - [AGENTS.md](AGENTS.md) — Diretrizes de Engenharia e Protocolo de Agentes
 - [frota.md](frota.md) — Ata da Reunião Inicial com o Setor de Frota
 - [.agents/rules/skill-routing-protocol.md](.agents/rules/skill-routing-protocol.md) — Matriz Técnica de Skills e Protocolos
+
+---
+
+## 11. Histórico de Versões
+
+| Versão | Data | Autor | Alterações |
+| :--- | :--- | :--- | :--- |
+| 1.1.0 | 25/08/2026 | Rodrigo Machado Meurer | Elaboração do PRD oficial: épicos, critérios em Gherkin, ERD, matriz RICE, riscos e plano de rollout |
+| 1.2.0 | 26/08/2026 | Equipe de Tecnologia | RF-07.3 atualizado com a situação real dos conectores MCP por harness e a governança de credenciais; ressalva de validação e bloqueadores adicionada ao §9; marcadores de progresso removidos do Gantt (nenhuma linha de código escrita); [BACKLOG.md](BACKLOG.md) incluído nas referências |

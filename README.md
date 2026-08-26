@@ -1,11 +1,11 @@
 ---
 project: Escritório Virtual Filtroamb
 task: Estrutura do Projeto
-version: 1.1.0
+version: 1.3.0
 requester: Denilson de Souza e Graziela de Souza
 sector: Administrativo
 collaborators: Nilson Gama, Jairo, Alex, Victor e Rodrigo Meurer
-date: 25/08/2026
+date: 26/08/2026
 status: Descoberta / PRD Elaborado
 ---
 
@@ -142,14 +142,16 @@ Consolidado a partir do PRD oficial e das reuniões de descoberta setoriais.
 
 #### Setoriais
 
-| Módulo | Setor | Status do requisito |
-| :--- | :--- | :--- |
-| Checklist de Veículos | Frota | Victor levantará os requisitos |
-| Controle de Manutenção | Frota | Victor levantará os requisitos |
-| Mapa de Oficinas | Frota | A detalhar |
-| Sistema da Portaria | Portaria | Manu levantará os requisitos |
-| Almoxarifado | Almoxarifado | Victor avaliará aplicativo existente |
-| Migração / Eliminação do EXP | Transversal | Diagnóstico pendente |
+| Módulo | Setor | Status do requisito | Backlog |
+| :--- | :--- | :--- | :--- |
+| Checklist de Veículos | Frota | Victor levantará os requisitos | REQ-01 |
+| Controle de Manutenção | Frota | Victor levantará os requisitos | REQ-02 |
+| Mapa de Oficinas | Frota | Incorporar a solução já desenvolvida por Victor | REQ-03 |
+| Sistema da Portaria | Portaria | Manu levantará os requisitos | REQ-04 |
+| Almoxarifado | Almoxarifado | Victor avaliará aplicativo existente | REQ-05 |
+| Migração / Eliminação do EXP | Transversal | Diagnóstico pendente | REQ-06 |
+
+> Todos os itens acima estão detalhados com critérios de aceite no [BACKLOG.md](BACKLOG.md) e espelhados no Jira.
 
 ### 4.2. Fora de Escopo (por ora)
 
@@ -288,12 +290,26 @@ A combinação permitirá responder tanto perguntas abertas ("como faço a abert
 
 ### 8.5. Agentes e MCP
 
-- **MCP Localhost Sequential Thinking:** Adiciona capacidades cognitivas de reflexão encadeada e busca semântica vetorial aos agentes, operando inteiramente em ambiente local. Já configurado.
-- **MCP (Model Context Protocol):** protocolo padrão para expor sistemas internos (ERP, bancos, APIs) a agentes de IA de forma segura e auditável.
-- **MCP Jira:** já configurado, permitindo que agentes consultem e atualizem o backlog do projeto.
-- **MCP Supabase:** Falta implementar.
-- **MCP N8N:** Falta implementar.
-- **MCP ERP (Vision):** Falta implementar (Usaremos o MCP criado pelo Jairo).
+**MCP (Model Context Protocol):** protocolo padrão para expor sistemas internos (ERP, bancos, APIs) a agentes de
+IA de forma segura e auditável.
+
+> [!IMPORTANT]
+> Cada harness de IA lê sua **própria** configuração de MCP. Um servidor configurado no Gemini CLI **não** fica
+> disponível no Claude Code, e vice-versa. Ao registrar um MCP, declarar em qual harness ele foi habilitado.
+> Para servidores de uso comum a todo o time, a configuração fica versionada em `.mcp.json` na raiz do repositório.
+
+| Servidor | Situação | Backlog |
+| :--- | :--- | :--- |
+| **MCP Jira** | ✅ Configurado — agentes consultam e atualizam o backlog do projeto | — |
+| **MCP Localhost Sequential Thinking** | ⚠️ Configurado no **Gemini CLI**; registrado no `.mcp.json` para o Claude Code, pendente de aprovação na próxima sessão | — |
+| **MCP ERP (Vision)** | 🟡 **Existe e será usado** — construído pelo Jairo, hoje configurado apenas no Gemini CLI. Requer auditoria, documentação e versão para o Claude Code | [INT-03](BACKLOG.md) |
+| **MCP Supabase** | 🔴 Falta implementar | [INT-01](BACKLOG.md) |
+| **MCP n8n** | 🔴 Falta implementar | [INT-02](BACKLOG.md) |
+
+> [!CAUTION]
+> **Segredos jamais em texto puro nos arquivos de configuração de MCP.** Auditoria de 26/08/2026 encontrou
+> credenciais de sistemas internos expostas dessa forma. Toda credencial deve vir de variável de ambiente ou
+> cofre de segredos — ver [GOV-03](BACKLOG.md) e [AGENTS.md](AGENTS.md).
 
 
 ### 8.6. Automação
@@ -304,13 +320,13 @@ O **n8n** orquestrará as automações entre EVF, ERP, telemetria e ferramentas 
 
 ## 9. Integrações
 
-| Integração | Direção | Situação |
-| :--- | :--- | :--- |
-| **ERP Vision** | Leitura de dados mestres | Banco de Dados do ERP |
-| **SASCAR** | Leitura de dados de frota | Aguardando API atualizada |
-| **Jira** (MCP) | Leitura e escrita de tarefas | Concluída |
-| **EXP** (legado) | Migração / descomissionamento | Diagnóstico pendente |
-| **Ollama** | Inferência de modelos locais | Em análise |
+| Integração | Direção | Situação | Backlog |
+| :--- | :--- | :--- | :--- |
+| **ERP Vision** | Leitura do banco de dados do ERP | MCP existente, a auditar e portar | INT-03 |
+| **SASCAR** | Leitura de dados de frota | Aguardando API atualizada | INT-04 |
+| **Jira** (MCP) | Leitura e escrita de tarefas | Concluída | — |
+| **EXP** (legado) | Migração / descomissionamento | Diagnóstico pendente | REQ-06 |
+| **Ollama** | Inferência de modelos locais | Em análise | IA-04 |
 | **VPS Oracle** | Hospedagem de serviços | Concluído |
 | **Vercel** | Deploy do frontend web | Concluído |
 | **Docker** | Containerização de serviços | Concluído |
@@ -376,8 +392,10 @@ código será criada no GitHub, em repositório próprio.
 Escritório Virtual - Filtroamb/
 ├── README.md                    # Este documento — visão geral e índice mestre
 ├── PRD.md                       # Documento Oficial de Requisitos do Produto (PRD)
+├── BACKLOG.md                   # Backlog de pendências e pontos em aberto
 ├── AGENTS.md                    # Diretrizes para agentes de IA neste repositório
 ├── frota.md                     # Notas da 1ª reunião com o setor de Frota
+├── .mcp.json                    # Servidores MCP do projeto (sem credenciais)
 └── .agents/
     ├── rules/
     │   └── skill-routing-protocol.md   # Matriz de roteamento skill ↔ domínio
@@ -394,6 +412,7 @@ Escritório Virtual - Filtroamb/
 | :--- | :--- |
 | [README.md](README.md) | Visão geral, arquitetura, stack, roadmap — ponto de entrada do projeto |
 | [PRD.md](PRD.md) | Documento Oficial de Requisitos do Produto (Épicos, Gherkin, ERD, RICE, Riscos) |
+| [BACKLOG.md](BACKLOG.md) | Backlog operacional — todas as pendências e pontos em aberto detalhados como tarefas |
 | [AGENTS.md](AGENTS.md) | Padrões de engenharia e protocolo de uso de skills por agentes de IA |
 | [frota.md](frota.md) | Ata da primeira reunião com o setor de Frota e lista de tarefas |
 
@@ -438,6 +457,24 @@ date: DD/MM/AAAA
 - **Decisões arquiteturais:** registrar como ADR antes da implementação.
 - **Versionamento do README:** incrementar `version` no frontmatter e registrar em
   [Histórico de Versões](#18-histórico-de-versões).
+
+### 13.3. Rastreabilidade de Tarefas
+
+Toda pendência do projeto segue um caminho único, do documento à execução:
+
+```
+README.md (origem)  →  BACKLOG.md (ID + detalhe)  →  Jira (execução)
+```
+
+1. **Toda pendência recebe um ID** no [BACKLOG.md](BACKLOG.md), com prefixo por bloco:
+   `GP-` governança · `INF-` infraestrutura · `IA-` inteligência artificial · `INT-` integrações ·
+   `GOV-` segurança e LGPD · `REQ-` requisitos setoriais.
+2. **O ID viaja para o Jira** como *label* e como prefixo do título — `[REQ-01] Checklist dos veículos`.
+   Isso permite localizar qualquer item por `labels = "REQ-01"` no JQL.
+3. **Toda tarefa cita a seção de origem** deste README, para que nenhuma pendência perca o contexto que a gerou.
+4. **Os épicos EP01–EP08** do [PRD.md](PRD.md) §3 existem no Jira e agrupam as tarefas de produto.
+5. **Ao concluir uma tarefa,** atualizar os três lugares: o status no Jira, o checkbox no `BACKLOG.md` e a
+   seção correspondente deste README.
 
 ---
 
@@ -497,27 +534,47 @@ date: DD/MM/AAAA
 
 ### 15.2. Em Andamento / Pendente
 
-| Tarefa | Responsável |
-| :--- | :--- |
-| Criar contas no Jira (todos devem informar seus e-mails) | Equipe |
-| Criar projeto no GitHub | Equipe TI |
-| Vincular contas ao projeto no GitHub | Equipe TI |
-| Customizar o Harness com informações e identidade visual da Filtroamb | Rodrigo |
-| Validar PRD com Victor e Manu (Checklist, Manutenção, Portaria) | Rodrigo / Victor / Manu |
-| Avaliar aplicativo existente de Almoxarifado | Victor |
-| Diagnosticar cenário atual do EXP (setores usuários, requisitos, plano de migração) | A definir |
-| Solicitar API atualizada do SASCAR | Victor |
-| Detalhar mapa com oficinas credenciadas | A definir |
-| Estruturar módulo de treinamentos | A definir |
-| Definir POPs a publicar na área do colaborador | A definir |
+O backlog completo — **38 tarefas** em 6 blocos, com contexto, prioridade MoSCoW, esforço, dependências e
+critérios de aceite — está no [BACKLOG.md](BACKLOG.md) e espelhado no Jira (projeto `SCRUM`).
 
-> Fonte: [frota.md](frota.md). Manter as duas listas sincronizadas conforme as tarefas avançam.
+**Prioridade máxima da Fase 0** — destravam todo o resto:
+
+| ID | Tarefa | Responsável | Jira |
+| :-- | :--- | :--- | :-- |
+| GP-01 | Criar contas no Jira (todos devem informar seus e-mails) | Equipe | SCRUM-5 |
+| GP-02 | Criar repositórios no GitHub (web e mobile) | Equipe TI | SCRUM-7 |
+| GP-03 | Vincular contas ao projeto no GitHub | Equipe TI | SCRUM-6 |
+| GP-06 | Concluir o Escopo Inicial do Projeto EVF | Rodrigo | SCRUM-2 |
+| GP-07 | Validar PRD com Victor e Manu | Rodrigo / Victor / Manu | SCRUM-27 |
+| GP-09 | Atribuir responsáveis às tarefas sem dono | Coordenação TI | SCRUM-29 |
+| GOV-03 | Sanear credenciais em texto puro nas configurações de MCP | Jairo | SCRUM-25 |
+
+**Bloqueadores da implementação** — a §7.3 determina que sejam resolvidos antes de escrever código:
+
+| ID | Tarefa | Responsável | Jira |
+| :-- | :--- | :--- | :-- |
+| INF-01 | Definir estratégia de ambientes (dev / homologação / produção) | Jairo | SCRUM-33 |
+| INF-02 | Definir versionamento e migrações de banco de dados | Jairo / Alex | SCRUM-34 |
+| INF-03 | Definir o pipeline de CI/CD | Jairo | SCRUM-35 |
+| INF-04 | Fechar a stack completa do app mobile | Equipe TI | SCRUM-36 |
+
+**Levantamento de requisitos setoriais** — REQ-01 a REQ-08, ver §4.1.
+
+**Demais blocos** — governança (GP-04, GP-05, GP-08, GP-10 a GP-13), IA (IA-01 a IA-04), integrações
+(INT-01 a INT-05) e segurança (GOV-01, GOV-02). Todos detalhados no [BACKLOG.md](BACKLOG.md).
+
+> Fontes: [frota.md](frota.md) e a varredura completa deste README. Manter as três listas — README, BACKLOG e
+> Jira — sincronizadas conforme as tarefas avançam, conforme a convenção de §13.3.
 
 ---
 
 ## 16. Pontos em Aberto
 
 Questões que precisam de decisão ou acompanhamento:
+
+> [!NOTE]
+> A varredura completa deste documento — pontos em aberto, itens em análise, em planejamento e em orçamento —
+> está consolidada como **38 tarefas acionáveis** no [BACKLOG.md](BACKLOG.md).
 
 | # | Questão | Status / Decisão |
 | :-- | :--- | :--- |
@@ -526,7 +583,10 @@ Questões que precisam de decisão ou acompanhamento:
 | 3 | **Política formal de LGPD** (tratamento, retenção, titularidade). | Será desenvolvida futuramente |
 | 4 | **Modelos de LLM** ainda não foram definidos. Um dos servidores locais que será utilizado para executar os modelos desenvolvidos pela equipe de tecnologia está em fase de orçamento de upgrade de hardware. | Em análise |
 | 5 | **Critérios de sucesso e KPIs** do projeto EVF serão planejados à medida que as melhorias forem implantadas — com mais informações reais, melhores serão os critérios definidos. | Progressivo |
-| 6 | **Cadência e cerimônias:** reunião semanal de alinhamento; sprints de 15 dias; demandas levantadas pelo time em conjunto com os setores. | ✅ Definido |
+| 6 | **Cadência e cerimônias:** reunião semanal de alinhamento; sprints de 15 dias; demandas levantadas pelo time em conjunto com os setores. | ✅ Definido — configurar no Jira ([GP-04](BACKLOG.md)) |
+| 7 | **Credenciais em texto puro** nas configurações de MCP dos harnesses de IA. Auditoria de 26/08/2026 encontrou segredos de sistemas internos armazenados sem proteção no perfil do usuário. | 🔴 Ação imediata — [GOV-03](BACKLOG.md) |
+| 8 | **Papéis de Product Owner e Scrum Master** não estão nomeados, embora a metodologia adotada seja Scrum (§11). Sem PO, a priorização do backlog e o aceite das entregas ficam sem dono formal. | Em definição — [GP-05](BACKLOG.md) |
+| 9 | **MCP do ERP Vision já existe** e será o utilizado, mas está configurado apenas no Gemini CLI. Precisa de auditoria de segurança, documentação e versão para o Claude Code antes de ser acoplado ao EVF. | Em análise — [INT-03](BACKLOG.md) |
 
 ---
 
@@ -554,12 +614,15 @@ Questões que precisam de decisão ou acompanhamento:
 | Versão | Data | Autor | Alterações |
 | :--- | :--- | :--- | :--- |
 | 1.1.0 | 25/08/2026 | Equipe de Tecnologia | Estruturação e consolidação oficial do projeto Escritório Virtual Filtroamb (EVF), incluindo PRD, escopo por setores, arquitetura, stack tecnológica, camada de IA local e governança |
+| 1.2.0 | 26/08/2026 | Equipe de Tecnologia | Criação do [BACKLOG.md](BACKLOG.md) a partir da varredura de pendências e pontos em aberto do README, com vínculos nas seções 12, 15.2 e 16 |
+| 1.3.0 | 26/08/2026 | Equipe de Tecnologia | Alinhamento geral do vault: §8.5 reescrita (MCP por harness, situação real de cada servidor, alerta de credenciais), §4.1 e §9 com IDs do backlog, §13.3 nova (rastreabilidade README → BACKLOG → Jira), §15.2 reorganizada por prioridade com chaves do Jira, §16 com quatro pontos em aberto novos, `.mcp.json` na estrutura do repositório |
 
 ---
 
 ## Documentos Relacionados
 
 - [PRD.md](PRD.md) — Documento Oficial de Requisitos do Produto (PRD)
+- [BACKLOG.md](BACKLOG.md) — Backlog de pendências e pontos em aberto detalhados como tarefas
 - [AGENTS.md](AGENTS.md) — Diretrizes de engenharia para agentes de IA
 - [frota.md](frota.md) — Notas da primeira reunião com o setor de Frota
 - [.agents/rules/skill-routing-protocol.md](.agents/rules/skill-routing-protocol.md) — Matriz de roteamento de skills

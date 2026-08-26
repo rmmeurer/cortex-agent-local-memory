@@ -25,6 +25,8 @@ Antes de planejar, documentar, desenhar arquitetura ou escrever código:
 | **RAG & Busca Híbrida (PGVector + Neo4j)** | `rag-engineer`, `rag-implementation`, `embedding-strategies`, `hybrid-search-implementation` |
 | **IA Localhost & Servidor de Visão** | `local-llm-expert`, `computer-vision-expert`, `agent-memory-systems` |
 | **Integração ERP Vision & Conectores** | `mcp-builder`, `mcp-tool-developer`, `auth-implementation-patterns` |
+| **Auditoria e Documentação de MCPs existentes** | `mcp-builder`, `mcp-tool-developer`, `logic-lens`, `postgres-best-practices`, `documentation`, `openapi-spec-generation` |
+| **Gestão de Backlog & Rastreabilidade** | `business-analyst`, `concise-planning`, `writing-plans`, `progressive-estimation` |
 | **Automação & Processos Administrativos** | `n8n-workflow-patterns`, `workflow-orchestration-patterns` |
 | **Treinamento & Adoção de Colaboradores** | `wiki-architect`, `wiki-onboarding`, `onboarding-psychologist`, `jobs-to-be-done-analyst` |
 | **Testes & Validação** | `test-driven-development`, `lint-and-validate`, `systematic-debugging` |
@@ -65,3 +67,32 @@ Catálogo local do projeto: `.agents/skills/` (100 skills instaladas).
 
 **Sem cobertura no catálogo global** (exigem pesquisa/documentação própria): Neo4j / Cypher,
 ERP Vision, Redis, LGPD, Scrum. Tratar via `deep-research` + `architecture-decision-records`.
+
+---
+
+## 5. Configuração de MCP por Harness
+
+Cada harness de IA lê sua **própria** configuração de MCP. Um servidor habilitado em um deles **não** fica
+disponível nos demais. Verificado em 26/08/2026:
+
+| Harness | Arquivo de configuração |
+| :--- | :--- |
+| **Claude Code** | `.mcp.json` na raiz do projeto (escopo de projeto, versionado) ou `~/.claude.json` (escopo de usuário) |
+| **Gemini CLI** | `~/.gemini/config/mcp_config.json` |
+
+Ao registrar um novo MCP, **declare em qual harness ele foi habilitado** e replique a configuração nos demais
+se o servidor for de uso comum ao time.
+
+> [!CAUTION]
+> **Segredos nunca em texto puro.** Nenhum arquivo de configuração de MCP deve conter usuário, senha, token ou
+> string de conexão. Use variáveis de ambiente ou cofre de segredos; o arquivo apenas referencia. Antes de
+> versionar qualquer configuração, confirme que ela está limpa. Ver `AGENTS.md` e a tarefa GOV-03 do
+> `BACKLOG.md`.
+
+---
+
+## 6. Rastreabilidade de Tarefas
+
+Toda pendência segue `README.md` → `BACKLOG.md` (ID) → Jira (execução), conforme o README §13.3. Antes de propor
+uma nova tarefa, verifique se ela já existe no `BACKLOG.md` — cada item tem um ID (`GP-`, `INF-`, `IA-`, `INT-`,
+`GOV-`, `REQ-`) que também é label e prefixo de título no Jira.

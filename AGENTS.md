@@ -13,3 +13,45 @@ Diretrizes gerais para agentes de IA atuando neste repositório.
    - **Integrações & ERP**: Protocolo MCP para conexões seguras com ERP Vision e sistemas internos (`mcp-builder`).
    - **Planejamento**: Sempre produza ou siga planos estruturados para tarefas não triviais (`concise-planning`, `writing-plans`).
 3. **Regras de Projeto**: Consulte detalhadamente as regras em `.agents/rules/` para diretrizes específicas de cada fluxo.
+
+## Gestão de Tarefas
+
+Toda pendência do projeto segue o caminho `README.md` → `BACKLOG.md` → Jira, conforme a convenção de
+rastreabilidade do [README §13.3](README.md#133-rastreabilidade-de-tarefas).
+
+- **Antes de propor uma nova tarefa**, verifique se ela já existe no [BACKLOG.md](BACKLOG.md). Cada item tem um
+  ID (`GP-`, `INF-`, `IA-`, `INT-`, `GOV-`, `REQ-`) que também é *label* e prefixo de título no Jira.
+- **Ao criar uma tarefa no Jira**, use o formato `[ID] Título`, aplique o ID como label e cite no corpo o
+  responsável, a prioridade MoSCoW, o esforço, a fase do roadmap e a seção do README que a originou.
+- **Ao concluir uma tarefa**, atualize os três lugares: status no Jira, checkbox no `BACKLOG.md` e a seção
+  correspondente do `README.md`.
+- **Não invente responsáveis.** Enquanto as contas do Jira não existirem (GP-01), o responsável é **citado no
+  corpo da tarefa**, nunca atribuído no campo.
+
+## Segurança de Credenciais e MCP
+
+> [!CAUTION]
+> **Nunca grave segredos em texto puro em arquivos de configuração de MCP** — nem em `.mcp.json`, nem nos
+> arquivos de perfil de qualquer harness. Auditoria de 26/08/2026 encontrou credenciais de sistemas internos
+> expostas dessa forma; o saneamento está registrado em GOV-03.
+
+- Credenciais vêm de **variáveis de ambiente ou cofre de segredos**; o arquivo de configuração apenas as
+  referencia.
+- Antes de versionar qualquer configuração de MCP, confirme que ela não contém usuário, senha, token ou string
+  de conexão.
+- Aplique **menor privilégio** ao usuário de banco de qualquer MCP que acesse dados corporativos — somente
+  leitura, restrito às entidades necessárias.
+- **Nunca replique o detalhe de uma exposição de credenciais em sistema externo** (ticket, e-mail, chat).
+  Descreva o problema em alto nível e mantenha o inventário no repositório.
+- Cada harness lê sua **própria** configuração de MCP. Um servidor habilitado no Gemini CLI não está disponível
+  no Claude Code. Ao registrar um MCP, declare em qual harness ele foi habilitado.
+
+## Documentos de Referência
+
+| Documento | Quando consultar |
+| :--- | :--- |
+| [README.md](README.md) | Visão geral, arquitetura, stack, roadmap e convenções |
+| [PRD.md](PRD.md) | Requisitos por épico, Gherkin, ERD, matriz RICE e riscos |
+| [BACKLOG.md](BACKLOG.md) | Pendências em aberto, responsáveis, prioridades e critérios de aceite |
+| [frota.md](frota.md) | Ata da primeira reunião com o setor de Frota |
+| [.agents/rules/skill-routing-protocol.md](.agents/rules/skill-routing-protocol.md) | Matriz domínio → skills |
