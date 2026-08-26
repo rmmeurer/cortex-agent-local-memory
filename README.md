@@ -1,11 +1,10 @@
 ---
 project: Escritório Virtual Filtroamb
 task: Estrutura do Projeto
-version: 1.3.1
-developer: Rodrigo Machado Meurer
+version: 1.1.0
 requester: Denilson de Souza e Graziela de Souza
 sector: Administrativo
-collaborators: Nilson Gama, Jairo, Alex, Victor
+collaborators: Nilson Gama, Jairo, Alex, Victor e Rodrigo Meurer
 date: 25/08/2026
 status: Descoberta / PRD Elaborado
 ---
@@ -554,12 +553,7 @@ Questões que precisam de decisão ou acompanhamento:
 
 | Versão | Data | Autor | Alterações |
 | :--- | :--- | :--- | :--- |
-| 1.3.1 | 25/08/2026 | Rodrigo Machado Meurer | Correção de tempo verbal (presente → futuro) em todo o documento; React Native marcado como em fase de estudos e planejamento com stack completa a definir |
-| 1.3.0 | 25/08/2026 | Rodrigo Machado Meurer | Atualização geral: lista completa de 22 setores + motoristas/ajudantes, equipe de TI atualizada, remoção dos diagramas de arquitetura, domínio alterado para evf.filtroamb.com.br, reescrita da camada de IA (modelo local, segurança, aplicações diárias), integrações atualizadas, pontos em aberto revisados |
-| 1.2.1 | 25/08/2026 | Rodrigo Machado Meurer | Reescrita da seção "Público-Alvo e Setores" — substituição da tabela por texto narrativo com foco na primeira etapa (Frota) e compromisso com todos os setores |
-| 1.2.0 | 25/08/2026 | Rodrigo Machado Meurer | Elaboração do PRD oficial ([PRD.md](PRD.md)), detalhamento dos 8 épicos funcionais, modelo de dados ERD, RAG híbrido (PGVector + Neo4j), telemetria SASCAR, matriz RICE/MoSCoW e atualização das tarefas |
-| 1.1.0 | 25/08/2026 | Rodrigo Machado Meurer | Expansão do README: sumário, arquitetura com diagramas, stack detalhada, integrações, segurança/LGPD, estrutura do repositório, convenções, roadmap, estado atual, pontos em aberto e glossário |
-| 1.0.1 | 25/08/2026 | Rodrigo Machado Meurer | Contexto do projeto e PRD inicial |
+| 1.1.0 | 25/08/2026 | Equipe de Tecnologia | Estruturação e consolidação oficial do projeto Escritório Virtual Filtroamb (EVF), incluindo PRD, escopo por setores, arquitetura, stack tecnológica, camada de IA local e governança |
 
 ---
 
