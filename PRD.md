@@ -2,10 +2,10 @@
 project: Escritório Virtual Filtroamb
 task: Documento de Requisitos do Produto (PRD)
 version: 1.1.0
-developer: Rodrigo Machado Meurer
+author: Rodrigo Machado Meurer
 requester: Denilson de Souza e Graziela de Souza
 sector: Administrativo / Frota / Tecnologia
-collaborators: Nilsom Gama, Jairo, Alex, Victor
+collaborators: Nilson Gama, Jairo, Alex, Victor
 date: 25/08/2026
 status: Aprovado para Planejamento
 ---
@@ -14,7 +14,7 @@ status: Aprovado para Planejamento
 ## Escritório Virtual Filtroamb (EVF)
 
 > **Versão:** 1.1.0 | **Data:** 25/08/2026 | **Status:** Especificação Oficial de Produto  
-> **Líder Técnico:** Rodrigo Machado Meurer | **Patrocinadores:** Denilson de Souza e Graziela de Souza
+> **Líder Técnico:** Nilson Gama | **Patrocinadores:** Denilson de Souza e Graziela de Souza
 
 ---
 

@@ -5,7 +5,7 @@ version: 1.3.1
 developer: Rodrigo Machado Meurer
 requester: Denilson de Souza e Graziela de Souza
 sector: Administrativo
-collaborators: Nilsom Gama, Jairo, Alex, Victor
+collaborators: Nilson Gama, Jairo, Alex, Victor
 date: 25/08/2026
 status: Descoberta / PRD Elaborado
 ---
@@ -265,7 +265,7 @@ A Filtroamb desenvolverá seus próprios modelos de IA, executados em **servidor
 
 O objetivo é que a IA esteja presente no dia a dia de todos os colaboradores, com aplicações como:
 
-- **Automação e validação de informações** — verificação automática de dados inseridos em formulários, checklists e processos, reduzindo erros e retrabalho.
+- **Automação e validação de informações** — verificação automática de dados inseridos em formulários, verificação de fotos de veículos, checklists e processos, reduzindo erros e retrabalho.
 - **Análise de dados** — geração de insights a partir dos dados operacionais, financeiros e ambientais da empresa, com dashboards inteligentes.
 - **Atendimento ao cliente** — assistentes inteligentes capazes de responder dúvidas e encaminhar demandas de forma automatizada.
 - **Busca inteligente (RAG)** — recuperação de documentos, POPs, treinamentos e base de conhecimento através de busca semântica combinada com grafo de relações.
@@ -307,8 +307,8 @@ O **n8n** orquestrará as automações entre EVF, ERP, telemetria e ferramentas 
 
 | Integração | Direção | Situação |
 | :--- | :--- | :--- |
-| **ERP Vision** | Leitura de dados mestres | A especificar |
-| **SASCAR** (telemetria) | Leitura de dados de frota | Aguardando API atualizada |
+| **ERP Vision** | Leitura de dados mestres | Banco de Dados do ERP |
+| **SASCAR** | Leitura de dados de frota | Aguardando API atualizada |
 | **Jira** (MCP) | Leitura e escrita de tarefas | Concluída |
 | **EXP** (legado) | Migração / descomissionamento | Diagnóstico pendente |
 | **Ollama** | Inferência de modelos locais | Em análise |
@@ -349,14 +349,14 @@ O **n8n** orquestrará as automações entre EVF, ERP, telemetria e ferramentas 
 
 ### 11.2. Equipe e Papéis
 
-| Nome | Papel | Setor |
-| :--- | :--- | :--- |
-| Rodrigo Machado Meurer | Desenvolvedor / Responsável técnico | Tecnologia |
-| Nilsom Gama | Colaborador | Tecnologia |
-| Jairo | Colaborador | Tecnologia |
-| Alex | Colaborador | Tecnologia |
-| Victor | Colaborador | Tecnologia |
-| Manu | Interlocutora de requisitos | Frota / Portaria |
+| Nome | Papel |
+| :--- | :--- |
+| Nilson Gama | Analista de Dados |
+| Rodrigo Meurer | Designer |
+| Jairo | Analista de TI |
+| Alex | Analista de Dados |
+| Victor | Analista de Dados |
+| Manu | Coordenadora da Frota |
 
 ### 11.3. Ferramentas de Gestão
 
