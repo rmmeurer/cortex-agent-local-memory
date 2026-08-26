@@ -63,6 +63,28 @@ To use this server with your favorite MCP client (like Claude Desktop, Antigravi
 ```
 *Make sure to replace `/absolute/path/to/...` with the actual path where you cloned the repository.*
 
+### Configuração por Harness
+
+| Harness | Arquivo de configuração | Observação |
+| :--- | :--- | :--- |
+| **Claude Code** | `.mcp.json` na raiz do projeto | Lido automaticamente ao abrir o projeto |
+| **Gemini CLI (Antigravity)** | `~/.gemini/config/mcp_config.json` | Configuração global de usuário |
+| **Cursor / VS Code** | Configuração do plugin MCP | Apontar para `node /caminho/absoluto/dist/index.js` |
+
+> **Importante:** Cada harness lê sua **própria** configuração. Um servidor configurado no Gemini CLI
+> não fica disponível no Claude Code automaticamente, e vice-versa.
+
+### Setup rápido (novos desenvolvedores)
+
+```bash
+git clone <url-do-repo>
+cd localhost-sequential-thinking
+bash setup.sh
+```
+
+O script verifica Node.js ≥ 18, instala dependências e compila o TypeScript.
+Na primeira chamada ao servidor, o modelo de embedding (~22 MB) é baixado automaticamente.
+
 ---
 
 ## 🧰 Available Tools
