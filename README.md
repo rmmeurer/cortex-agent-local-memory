@@ -1,18 +1,18 @@
 ---
 project: Escritório Virtual Filtroamb
 task: Estrutura do Projeto
-version: 1.2.0
+version: 1.3.1
 developer: Rodrigo Machado Meurer
 requester: Denilson de Souza e Graziela de Souza
 sector: Administrativo
-collaborators: Nilson Gama, Jairo, Alex, Vitor
+collaborators: Nilsom Gama, Jairo, Alex, Victor
 date: 25/08/2026
 status: Descoberta / PRD Elaborado
 ---
 
 # Escritório Virtual Filtroamb (EVF)
 
-> HUB de ferramentas digitais inteligentes que coloca o colaborador da Filtroamb no centro do ecossistema tecnológico da empresa.
+> HUB de ferramentas digitais inteligentes que colocará o colaborador da Filtroamb no centro do ecossistema tecnológico da empresa.
 
 ---
 
@@ -43,18 +43,13 @@ status: Descoberta / PRD Elaborado
 
 ### 1.1. Contexto
 
-O **Escritório Virtual da Filtroamb** é um HUB de ferramentas digitais que tem como objetivo transformar a
-interação do colaborador com a empresa através da tecnologia.
+O **Escritório Virtual da Filtroamb** é um HUB de ferramentas digitais que tem como objetivo transformar a interação do colaborador com a empresa através da tecnologia.
 
-Hoje cada colaborador utiliza ferramentas independentes e separadas, frequentemente externas ao ambiente da
-empresa. Isso gera dispersão de informação, retrabalho, ausência de rastreabilidade e uma curva de adoção
-alta a cada nova solução introduzida.
+Hoje cada colaborador utiliza ferramentas independentes e separadas, frequentemente externas ao ambiente da empresa. Isso gera dispersão de informação, retrabalho, ausência de rastreabilidade e uma curva de adoção alta a cada nova solução introduzida.
 
 ### 1.2. Proposta de Valor
 
-Em vez de cada colaborador buscar soluções em locais externos, todas as ferramentas passam a estar
-disponíveis **no mesmo ecossistema**, com identidade visual, autenticação, permissões e base de conhecimento
-unificadas.
+Em vez de cada colaborador buscar soluções em locais externos, todas as ferramentas passarão a estar disponíveis **no mesmo ecossistema**, com identidade visual, autenticação, permissões e base de conhecimento unificadas.
 
 | Situação Atual | Situação Alvo (EVF) |
 | :--- | :--- |
@@ -66,8 +61,7 @@ unificadas.
 
 ### 1.3. Missão da Equipe de Tecnologia
 
-Desenvolver um ambiente tecnológico poderoso seguindo as melhores metodologias e práticas de desenvolvimento,
-com foco em **Inteligência Artificial e Automação**.
+Desenvolver um ambiente tecnológico poderoso seguindo as melhores metodologias e práticas de desenvolvimento, com foco em **Inteligência Artificial e Automação**.
 
 ---
 
@@ -86,10 +80,10 @@ com foco em **Inteligência Artificial e Automação**.
 
 | Princípio | Significado prático |
 | :--- | :--- |
-| **Colaborador no centro** | Cada funcionalidade nasce de uma dor real levantada com o setor. |
-| **Um ecossistema, não um portal de links** | Autenticação, dados e permissões compartilhados entre módulos. |
-| **IA como camada transversal** | IA não é um módulo isolado — atravessa busca, automação e suporte. |
-| **Mobile é cidadão de primeira classe** | O colaborador de campo (frota, portaria) acessa pelo celular. |
+| **Colaborador no centro** | Cada funcionalidade nascerá de uma dor real levantada com o setor. |
+| **Um ecossistema, não um portal de links** | Autenticação, dados e permissões serão compartilhados entre módulos. |
+| **IA como camada transversal** | IA não será um módulo isolado — atravessará busca, automação e suporte. |
+| **Mobile é cidadão de primeira classe** | O colaborador de campo (frota, portaria) acessará pelo celular. |
 | **Documentar antes de codificar** | Requisitos e decisões registrados antes da implementação. |
 | **Padrões de engenharia obrigatórios** | Ver `AGENTS.md` e `.agents/rules/`. |
 
@@ -97,19 +91,32 @@ com foco em **Inteligência Artificial e Automação**.
 
 ## 3. Público-Alvo e Setores
 
-O EVF atende **todos os colaboradores da Filtroamb**, com módulos específicos por setor.
+O Escritório Virtual Filtroamb está sendo concebido para atender **todos os setores e todos os colaboradores da empresa**. Desde o início, o projeto é pensado de forma abrangente — cada área será contemplada com ferramentas e melhorias adequadas à sua operação.
 
-| Setor | Envolvidos identificados | Necessidades mapeadas |
-| :--- | :--- | :--- |
-| **Administrativo** | Denilson de Souza, Graziela de Souza | Solicitantes do projeto; processos administrativos, documentos |
-| **Frota** | Manu, Victor | Checklist de veículos, controle de manutenção, mapa de oficinas, telemetria |
-| **Almoxarifado** | Victor | Aplicativo de controle de estoque (a avaliar) |
-| **Portaria** | Manu | Sistema de controle de portaria |
-| **Tecnologia** | Rodrigo Machado Meurer, Nilson Gama, Jairo, Alex, Vitor | Desenvolvimento, infraestrutura, integrações |
-| **Treinamento / RH** | Tony (ideia original) | Treinamentos, POPs, onboarding |
+Os setores da Filtroamb que serão contemplados pelo EVF são:
 
-> As necessidades acima estão em fase de **levantamento de requisitos**. O detalhamento das conversas por
-> setor fica em documentos dedicados (ex.: [frota.md](frota.md)).
+> Diretorias · OLUC · Comercial · TRR · Almoxarifado · Financeiro · Contas a Pagar · Contas a Receber · Fiscal · Compras · Portaria · Administrativo · RH · TI · Marketing · Ambiental · Qualidade · Segurança do Trabalho · Frota · Serviços · Tratamento de Efluentes · Logística de Resíduos
+
+Além dos setores acima, o EVF também atenderá **motoristas e ajudantes** — profissionais de campo que interagirão com a plataforma principalmente pelo aplicativo mobile.
+
+### 3.1. Foco da Primeira Etapa
+
+Na primeira etapa do projeto, que compreende **planejamento, setup de infraestrutura e início do desenvolvimento**, o foco principal será o **setor de Frota**. Isso significa que os primeiros módulos funcionais entregues estarão diretamente ligados às necessidades desse setor — como checklist de veículos, controle de manutenção e integração com telemetria.
+
+No entanto, isso não impede que **melhorias adjacentes de outros setores** sejam aplicadas ao longo dessa mesma etapa, sempre que houver sinergia ou oportunidade de entregar valor antecipado.
+
+### 3.2. Compromisso com Todos os Setores
+
+A equipe de tecnologia tem como objetivo desenvolver melhorias que impactarão positivamente o dia a dia de **todos os colaboradores**, independentemente do setor. O EVF não se limitará a resolver demandas pontuais — ele será a base para construir **tecnologia própria da Filtroamb**, incluindo:
+
+- **Inteligência Artificial própria** — modelos treinados com dados internos para busca, suporte e análise.
+- **Validações de segurança** — controles de acesso, auditoria e conformidade com LGPD.
+- **Automações de tarefas** — fluxos automatizados que eliminam trabalho manual repetitivo.
+- **Dashboards e métricas** — painéis interativos com KPIs por setor e por processo.
+- **Treinamentos aos colaboradores** — trilhas de capacitação e POPs acessíveis pelo app.
+- E **muitas outras melhorias** que serão identificadas e priorizadas em conjunto com cada setor.
+
+> O detalhamento das necessidades setoriais está em fase de **levantamento de requisitos** e fica registrado em documentos dedicados (ex.: [frota.md](frota.md)).
 
 ---
 
@@ -124,15 +131,15 @@ Consolidado a partir do PRD oficial e das reuniões de descoberta setoriais.
 
 #### Núcleo (plataforma)
 
-| Módulo | Descrição | Origem |
-| :--- | :--- | :--- |
-| Autenticação e Perfis | Login único, perfis por setor e cargo | PRD |
-| Área do Colaborador | Espaço pessoal com documentos, POPs e informações | Reunião Frota |
-| Base de Conhecimento | Documentos internos com busca semântica (RAG) | PRD |
-| Painéis e KPIs | Dashboards visuais interativos e métricas personalizadas | PRD |
-| Formulários e Validações | Captura estruturada de dados com regras de negócio | PRD |
-| Treinamentos | Trilhas de capacitação para colaboradores | Tony / Reunião Frota |
-| POPs | Procedimentos Operacionais Padrão publicados no app | Reunião Frota |
+| Módulo | Descrição |
+| :--- | :--- |
+| Autenticação e Perfis | Login único, perfis por setor e cargo |
+| Área do Colaborador | Espaço pessoal com documentos, POPs e informações |
+| Base de Conhecimento | Documentos internos com busca semântica (RAG) |
+| Painéis e KPIs | Dashboards visuais interativos e métricas personalizadas |
+| Formulários e Validações | Captura estruturada de dados com regras de negócio |
+| Treinamentos | Trilhas de capacitação para colaboradores |
+| POPs | Procedimentos Operacionais Padrão publicados no app |
 
 #### Setoriais
 
@@ -157,76 +164,7 @@ Consolidado a partir do PRD oficial e das reuniões de descoberta setoriais.
 
 ## 5. Arquitetura
 
-### 5.1. Visão de Contexto
-
-```mermaid
-graph TB
-    subgraph Usuarios["Colaboradores Filtroamb"]
-        ADM["Administrativo"]
-        FRO["Frota / Campo"]
-        POR["Portaria"]
-    end
-
-    subgraph EVF["Escritório Virtual Filtroamb"]
-        WEB["Web App<br/>Next.js"]
-        APP["App Mobile<br/>React Native"]
-        API["Backend / API<br/>Supabase"]
-        IA["Camada de IA<br/>RAG + Agentes"]
-        AUT["Automações<br/>n8n"]
-    end
-
-    subgraph Externos["Sistemas Externos"]
-        ERP["ERP Vision"]
-        SAS["SASCAR<br/>Telemetria"]
-        JIRA["Jira"]
-    end
-
-    ADM --> WEB
-    FRO --> APP
-    POR --> APP
-    WEB --> API
-    APP --> API
-    API --> IA
-    API --> AUT
-    AUT --> ERP
-    AUT --> SAS
-    AUT --> JIRA
-    IA --> API
-```
-
-### 5.2. Visão de Containers
-
-```mermaid
-graph LR
-    subgraph Cloud["Nuvem"]
-        VER["Vercel<br/>Web Admin"]
-    end
-
-    subgraph VPS["VPS Oracle"]
-        TRA["Traefik<br/>Proxy reverso + TLS"]
-        PTN["Portainer<br/>Gestão de containers"]
-        SUP["Supabase self-hosted<br/>Auth + DB + Storage + Realtime"]
-        PGV["PostgreSQL + PGVector<br/>Dados + Embeddings"]
-        NEO["Neo4j<br/>Grafo de conhecimento"]
-        RED["Redis<br/>Cache + Filas"]
-        N8N["n8n<br/>Automações"]
-    end
-
-    subgraph Local["Servidores On-Premise"]
-        LLM["Modelos locais<br/>LLM / Visão"]
-    end
-
-    VER --> TRA
-    TRA --> SUP
-    TRA --> N8N
-    SUP --> PGV
-    SUP --> RED
-    SUP --> NEO
-    N8N --> NEO
-    N8N --> LLM
-```
-
-### 5.3. Decisões Arquiteturais
+### 5.1. Decisões Arquiteturais
 
 Decisões relevantes devem ser registradas como **ADRs** (Architecture Decision Records), conforme a skill
 `architecture-decision-records`. Decisões já assumidas no PRD:
@@ -250,7 +188,7 @@ Decisões relevantes devem ser registradas como **ADRs** (Architecture Decision 
 | Frontend Web | **Next.js 15** (App Router), **React 19** | Portal web e área administrativa |
 | Estilo | **Tailwind CSS v4** | Design system e interface responsiva |
 | Linguagem | **TypeScript** | Tipagem estática de ponta a ponta |
-| Mobile | **React Native** | Aplicativo do colaborador (campo e escritório) |
+| Mobile | **React Native** *(em fase de estudos e planejamento — stack completa a definir)* | Aplicativo do colaborador (campo e escritório) |
 | ORM | **Drizzle ORM** | Schemas tipados e migrações versionadas |
 
 ### 6.2. Dados e Backend
@@ -290,14 +228,14 @@ Decisões relevantes devem ser registradas como **ADRs** (Architecture Decision 
 
 | Domínio | Uso | Status |
 | :--- | :--- | :--- |
-| `dashboard.filtroamb.com.br` | Painel / Web Admin | Registro CNAME já ajustado |
+| `evf.filtroamb.com.br` | Escritório Virtual Filtroamb | Registro CNAME já ajustado |
 
 ### 7.2. Topologia
 
-- **Camada pública (Vercel):** aplicação web entregue via CDN, com deploy contínuo a partir do GitHub.
-- **Camada autogerida (VPS Oracle):** Traefik expõe apenas os serviços necessários; Portainer administra os
-  containers; Supabase, Neo4j, Redis e n8n executam em rede interna.
-- **Camada on-premise:** servidores locais executam modelos de LLM e visão computacional para cargas que não
+- **Camada pública (Vercel):** aplicação web será entregue via CDN, com deploy contínuo a partir do GitHub.
+- **Camada autogerida (VPS Oracle):** Traefik exporá apenas os serviços necessários; Portainer administrará os
+  containers; Supabase, Neo4j, Redis e n8n executarão em rede interna.
+- **Camada on-premise:** servidores locais executarão modelos de LLM e visão computacional para cargas que não
   devem sair da rede corporativa.
 
 ### 7.3. Ambientes Previstos
@@ -315,51 +253,72 @@ Decisões relevantes devem ser registradas como **ADRs** (Architecture Decision 
 
 ## 8. Camada de Inteligência Artificial
 
-A IA é uma **camada transversal** do EVF, não um módulo isolado.
+A Inteligência Artificial será uma **camada transversal** do EVF, não um módulo isolado. A equipe de tecnologia da Filtroamb está comprometida em **desenvolver IA própria** — modelos treinados e ajustados com dados internos da empresa, executados em infraestrutura local para garantir total soberania sobre as informações corporativas.
 
-### 8.1. RAG Híbrido
+### 8.1. Desenvolvimento de Modelo Local
+
+A Filtroamb desenvolverá seus próprios modelos de IA, executados em **servidores on-premise** via **Ollama**. Isso garantirá que dados sensíveis da empresa e de clientes nunca trafeguem para provedores externos. Os modelos serão treinados e ajustados para atender às necessidades específicas da operação.
+
+> **Status atual:** A equipe está desenvolvendo a arquitetura da camada de IA e realizando orçamento de upgrades de hardware no servidor local que será utilizado para executar os modelos desenvolvidos pela equipe de tecnologia.
+
+### 8.2. Aplicações da IA nas Tarefas Diárias
+
+O objetivo é que a IA esteja presente no dia a dia de todos os colaboradores, com aplicações como:
+
+- **Automação e validação de informações** — verificação automática de dados inseridos em formulários, checklists e processos, reduzindo erros e retrabalho.
+- **Análise de dados** — geração de insights a partir dos dados operacionais, financeiros e ambientais da empresa, com dashboards inteligentes.
+- **Atendimento ao cliente** — assistentes inteligentes capazes de responder dúvidas e encaminhar demandas de forma automatizada.
+- **Busca inteligente (RAG)** — recuperação de documentos, POPs, treinamentos e base de conhecimento através de busca semântica combinada com grafo de relações.
+
+### 8.3. Segurança de Dados Sensíveis
+
+A estratégia de IA da Filtroamb priorizará a **segurança e a privacidade**:
+
+- Dados corporativos e de clientes serão processados **exclusivamente em servidores locais**.
+- Nenhum dado sensível trafegará para provedores externos de IA.
+- Políticas de acesso e auditoria garantirão rastreabilidade de todas as interações com os modelos.
+
+### 8.4. RAG Híbrido
 
 O projeto prevê **RAG (Retrieval-Augmented Generation)** combinando duas estratégias de recuperação:
 
-- **Busca vetorial (PGVector):** similaridade semântica sobre documentos, POPs, treinamentos e base de
-  conhecimento.
-- **Busca em grafo (Neo4j):** relações explícitas entre entidades corporativas (colaborador → setor →
-  processo → documento → veículo, etc.).
+- **Busca vetorial (PGVector):** similaridade semântica sobre documentos, POPs, treinamentos e base de conhecimento.
+- **Busca em grafo (Neo4j):** relações explícitas entre entidades corporativas (colaborador → setor → processo → documento → veículo, etc.).
 
-A combinação permite responder tanto perguntas abertas ("como faço a abertura de uma OS?") quanto perguntas
-relacionais ("quais POPs se aplicam ao setor de frota?").
+A combinação permitirá responder tanto perguntas abertas ("como faço a abertura de uma OS?") quanto perguntas relacionais ("quais POPs se aplicam ao setor de frota?").
 
-### 8.2. Agentes e MCP
+### 8.5. Agentes e MCP
 
-- **MCP (Model Context Protocol):** protocolo padrão para expor sistemas internos (ERP, bancos, APIs) a
-  agentes de IA de forma segura e auditável.
+- **MCP Localhost Sequential Thinking:** Adiciona capacidades cognitivas de reflexão encadeada e busca semântica vetorial aos agentes, operando inteiramente em ambiente local. Já configurado.
+- **MCP (Model Context Protocol):** protocolo padrão para expor sistemas internos (ERP, bancos, APIs) a agentes de IA de forma segura e auditável.
 - **MCP Jira:** já configurado, permitindo que agentes consultem e atualizem o backlog do projeto.
-- **Harness customizado:** interface de IA a ser personalizada com as informações e a identidade visual da
-  Filtroamb.
+- **MCP Supabase:** Falta implementar.
+- **MCP N8N:** Falta implementar.
+- **MCP ERP (Vision):** Falta implementar (Usaremos o MCP criado pelo Jairo).
 
-### 8.3. Modelos Locais
 
-Modelos de linguagem e de visão computacional executados em servidores on-premise, para os casos em que os
-dados não devem trafegar para provedores externos.
+### 8.6. Automação
 
-### 8.4. Automação
-
-O **n8n** orquestra as automações entre EVF, ERP, telemetria e ferramentas de gestão — desde sincronizações
-periódicas até fluxos disparados por eventos da aplicação.
+O **n8n** orquestrará as automações entre EVF, ERP, telemetria e ferramentas de gestão — desde sincronizações periódicas até fluxos disparados por eventos da aplicação.
 
 ---
 
 ## 9. Integrações
 
-| Integração | Direção | Situação | Responsável |
-| :--- | :--- | :--- | :--- |
-| **ERP Vision** | Leitura de dados mestres | A especificar | Equipe TI |
-| **SASCAR** (telemetria) | Leitura de dados de frota | Aguardando API atualizada | Victor solicita ao Tony |
-| **Jira** (MCP) | Leitura e escrita de tarefas | Concluída | Rodrigo |
-| **GitHub** | Código e colaboração | Projeto a criar | Equipe TI |
-| **EXP** (legado) | Migração / descomissionamento | Diagnóstico pendente | A definir |
+| Integração | Direção | Situação |
+| :--- | :--- | :--- |
+| **ERP Vision** | Leitura de dados mestres | A especificar |
+| **SASCAR** (telemetria) | Leitura de dados de frota | Aguardando API atualizada |
+| **Jira** (MCP) | Leitura e escrita de tarefas | Concluída |
+| **EXP** (legado) | Migração / descomissionamento | Diagnóstico pendente |
+| **Ollama** | Inferência de modelos locais | Em análise |
+| **VPS Oracle** | Hospedagem de serviços | Concluído |
+| **Vercel** | Deploy do frontend web | Concluído |
+| **Docker** | Containerização de serviços | Concluído |
+| **Supabase** | BaaS (Auth + DB + Storage) | Concluído |
+| **GitHub** | Código e colaboração | Concluído |
 
-> Integrações com sistemas externos devem ser especificadas via **OpenAPI** e implementadas com os padrões de
+> Integrações com sistemas externos deverão ser especificadas via **OpenAPI** e implementadas com os padrões de
 > autenticação descritos em [.agents/rules/skill-routing-protocol.md](.agents/rules/skill-routing-protocol.md).
 
 ---
@@ -370,7 +329,7 @@ periódicas até fluxos disparados por eventos da aplicação.
 | :--- | :--- |
 | **Autenticação** | Supabase Auth como provedor único de identidade |
 | **Autorização** | **Row-Level Security (RLS)** estrito no PostgreSQL — regra no banco, não apenas na aplicação |
-| **Segregação por setor** | Colaborador acessa apenas os dados do seu escopo funcional |
+| **Segregação por setor** | Colaborador acessará apenas os dados do seu escopo funcional |
 | **Dados sensíveis** | Processamento por modelos locais quando houver dado pessoal ou estratégico |
 | **Transporte** | TLS obrigatório, terminado no Traefik |
 | **LGPD** | Requer política formal de tratamento, retenção e titularidade dos dados |
@@ -393,22 +352,18 @@ periódicas até fluxos disparados por eventos da aplicação.
 | Nome | Papel | Setor |
 | :--- | :--- | :--- |
 | Rodrigo Machado Meurer | Desenvolvedor / Responsável técnico | Tecnologia |
-| Denilson de Souza | Solicitante | Administrativo |
-| Graziela de Souza | Solicitante | Administrativo |
-| Nilson Gama | Colaborador | Tecnologia |
+| Nilsom Gama | Colaborador | Tecnologia |
 | Jairo | Colaborador | Tecnologia |
 | Alex | Colaborador | Tecnologia |
-| Vitor | Colaborador | Tecnologia |
+| Victor | Colaborador | Tecnologia |
 | Manu | Interlocutora de requisitos | Frota / Portaria |
-| Victor | Levantamento de requisitos | Frota / Almoxarifado |
-| Tony | Origem de demandas (treinamentos, SASCAR) | A confirmar |
 
 ### 11.3. Ferramentas de Gestão
 
 | Ferramenta | Uso | Status |
 | :--- | :--- | :--- |
 | **Jira** | Backlog, sprints, tarefas | Projeto criado |
-| **GitHub** | Código, revisões, versionamento | Projeto a criar |
+| **GitHub** | Código, revisões, versionamento | Concluído |
 | **Obsidian** | Documentação viva do projeto | Em uso (este repositório) |
 
 ---
@@ -460,7 +415,7 @@ Skills candidatas ainda **não instaladas** (importar sob demanda): `nextjs-app-
 
 ### 13.1. Frontmatter
 
-Todo documento do vault inicia com frontmatter YAML:
+Todo documento do vault iniciará com frontmatter YAML:
 
 ```yaml
 ---
@@ -535,7 +490,7 @@ date: DD/MM/AAAA
 
 - [x] Criar projeto no Jira
 - [x] Criar tarefa "Escopo Inicial do Projeto EVF"
-- [x] Trocar registro CNAME da rota `dashboard.filtroamb.com.br`
+- [x] Trocar registro CNAME da rota `evf.filtroamb.com.br`
 - [x] Configurar MCP Jira
 - [x] Estruturar catálogo local de skills (100 skills)
 - [x] Elaborar Documento Oficial de Requisitos do Produto ([PRD.md](PRD.md))
@@ -552,9 +507,9 @@ date: DD/MM/AAAA
 | Validar PRD com Victor e Manu (Checklist, Manutenção, Portaria) | Rodrigo / Victor / Manu |
 | Avaliar aplicativo existente de Almoxarifado | Victor |
 | Diagnosticar cenário atual do EXP (setores usuários, requisitos, plano de migração) | A definir |
-| Solicitar API atualizada do SASCAR | Victor → Tony |
+| Solicitar API atualizada do SASCAR | Victor |
 | Detalhar mapa com oficinas credenciadas | A definir |
-| Estruturar módulo de treinamentos | A definir (origem: Tony) |
+| Estruturar módulo de treinamentos | A definir |
 | Definir POPs a publicar na área do colaborador | A definir |
 
 > Fonte: [frota.md](frota.md). Manter as duas listas sincronizadas conforme as tarefas avançam.
@@ -563,18 +518,16 @@ date: DD/MM/AAAA
 
 ## 16. Pontos em Aberto
 
-Questões que precisam de decisão antes do início da implementação:
+Questões que precisam de decisão ou acompanhamento:
 
-| # | Questão | Impacto |
+| # | Questão | Status / Decisão |
 | :-- | :--- | :--- |
-| 1 | **ERP: "Vision" ou "Oracle"?** O PRD cita `Vision "ERP"`, enquanto `AGENTS.md` e o protocolo de skills mencionam "Oracle ERP". "VPS Oracle" refere-se à infraestrutura, não ao ERP. | Define a estratégia de integração |
-| 2 | Estratégia de ambientes (dev/homolog/prod) e pipeline de CI/CD | Bloqueia o início do desenvolvimento |
-| 3 | Monorepo (web + mobile) ou repositórios separados | Estrutura do projeto no GitHub |
-| 4 | Política formal de LGPD (tratamento, retenção, titularidade) | Requisito legal |
-| 5 | Quais modelos de LLM serão executados on-premise e em qual hardware | Dimensionamento de infraestrutura |
-| 6 | Critérios de sucesso e KPIs do próprio projeto EVF | Medição do valor entregue |
-| 7 | Cadência de sprints, papéis Scrum e definição de "pronto" | Organização do time |
-| 8 | Grafia do colaborador: "Vitor" (frontmatter) ou "Victor" ([frota.md](frota.md)) — mesma pessoa? | Consistência da documentação |
+| 1 | **ERP é o Vision; VPS é a Oracle.** Esclarecida a diferença entre o ERP corporativo (Vision) e a infraestrutura de hospedagem (VPS Oracle). | ✅ Resolvido |
+| 2 | **Repositórios separados** para web e mobile. | ✅ Resolvido |
+| 3 | **Política formal de LGPD** (tratamento, retenção, titularidade). | Será desenvolvida futuramente |
+| 4 | **Modelos de LLM** ainda não foram definidos. Um dos servidores locais que será utilizado para executar os modelos desenvolvidos pela equipe de tecnologia está em fase de orçamento de upgrade de hardware. | Em análise |
+| 5 | **Critérios de sucesso e KPIs** do projeto EVF serão planejados à medida que as melhorias forem implantadas — com mais informações reais, melhores serão os critérios definidos. | Progressivo |
+| 6 | **Cadência e cerimônias:** reunião semanal de alinhamento; sprints de 15 dias; demandas levantadas pelo time em conjunto com os setores. | ✅ Definido |
 
 ---
 
@@ -601,6 +554,9 @@ Questões que precisam de decisão antes do início da implementação:
 
 | Versão | Data | Autor | Alterações |
 | :--- | :--- | :--- | :--- |
+| 1.3.1 | 25/08/2026 | Rodrigo Machado Meurer | Correção de tempo verbal (presente → futuro) em todo o documento; React Native marcado como em fase de estudos e planejamento com stack completa a definir |
+| 1.3.0 | 25/08/2026 | Rodrigo Machado Meurer | Atualização geral: lista completa de 22 setores + motoristas/ajudantes, equipe de TI atualizada, remoção dos diagramas de arquitetura, domínio alterado para evf.filtroamb.com.br, reescrita da camada de IA (modelo local, segurança, aplicações diárias), integrações atualizadas, pontos em aberto revisados |
+| 1.2.1 | 25/08/2026 | Rodrigo Machado Meurer | Reescrita da seção "Público-Alvo e Setores" — substituição da tabela por texto narrativo com foco na primeira etapa (Frota) e compromisso com todos os setores |
 | 1.2.0 | 25/08/2026 | Rodrigo Machado Meurer | Elaboração do PRD oficial ([PRD.md](PRD.md)), detalhamento dos 8 épicos funcionais, modelo de dados ERD, RAG híbrido (PGVector + Neo4j), telemetria SASCAR, matriz RICE/MoSCoW e atualização das tarefas |
 | 1.1.0 | 25/08/2026 | Rodrigo Machado Meurer | Expansão do README: sumário, arquitetura com diagramas, stack detalhada, integrações, segurança/LGPD, estrutura do repositório, convenções, roadmap, estado atual, pontos em aberto e glossário |
 | 1.0.1 | 25/08/2026 | Rodrigo Machado Meurer | Contexto do projeto e PRD inicial |
