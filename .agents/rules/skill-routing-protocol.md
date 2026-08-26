@@ -20,11 +20,11 @@ Antes de planejar, documentar, desenhar arquitetura ou escrever código:
 | **Planejamento & Sprints** | `concise-planning`, `writing-plans`, `executing-plans`, `planning-with-files` |
 | **Arquitetura & C4 Model** | `c4-architecture-c4-architecture`, `c4-container`, `architecture-decision-records`, `docs-architect` |
 | **Frontend Web (Next.js / Tailwind)** | `ui-ux-pro-max`, `frontend-design`, `tailwind-patterns`, `react-patterns` |
-| **Aplicativo Mobile (React Native)** | `react-native-architecture`, `mobile-design`, `ui-ux-pro-max` |
+| **Aplicativo Mobile (React Native - em estudos)** | `react-native-architecture`, `mobile-design`, `ui-ux-pro-max` |
 | **Banco de Dados & Supabase** | `postgres-best-practices`, `claimable-postgres`, `drizzle-orm-expert`, `database-design` |
 | **RAG & Busca Híbrida (PGVector + Neo4j)** | `rag-engineer`, `rag-implementation`, `embedding-strategies`, `hybrid-search-implementation` |
 | **IA Localhost & Servidor de Visão** | `local-llm-expert`, `computer-vision-expert`, `agent-memory-systems` |
-| **Integração Oracle ERP & Conectores** | `mcp-builder`, `mcp-tool-developer`, `auth-implementation-patterns` |
+| **Integração ERP Vision & Conectores** | `mcp-builder`, `mcp-tool-developer`, `auth-implementation-patterns` |
 | **Automação & Processos Administrativos** | `n8n-workflow-patterns`, `workflow-orchestration-patterns` |
 | **Treinamento & Adoção de Colaboradores** | `wiki-architect`, `wiki-onboarding`, `onboarding-psychologist`, `jobs-to-be-done-analyst` |
 | **Testes & Validação** | `test-driven-development`, `lint-and-validate`, `systematic-debugging` |
@@ -64,4 +64,4 @@ Catálogo local do projeto: `.agents/skills/` (100 skills instaladas).
 `accessibility-compliance-accessibility-audit`, `whatsapp-cloud-api`.
 
 **Sem cobertura no catálogo global** (exigem pesquisa/documentação própria): Neo4j / Cypher,
-Oracle ERP e ERP Vision, Redis, LGPD, Scrum. Tratar via `deep-research` + `architecture-decision-records`.
+ERP Vision, Redis, LGPD, Scrum. Tratar via `deep-research` + `architecture-decision-records`.

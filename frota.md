@@ -1,5 +1,5 @@
 ---
-project: Escritório Virtual Filtroamnb
+project: Escritório Virtual Filtroamb
 task: Primeira Reunião - Manu
 developer: Rodrigo Machado Meurer
 requester: Manu
@@ -19,17 +19,17 @@ Esse é documento contém as anotações da primeira conversa realizada com a Ma
 - Criar contas no Jira: Todos devem informar seus emails.
 - Vincular contas no projeto no GitHub
 - Criar projeto no GitHub
-- Trocar registro CNAME da rota dashboard.filtroamb.com.br - (Finalizada)
-- Customizar DeepSeek Harness com as informações e identidade visual da Filtroamb
+- Trocar registro CNAME da rota evf.filtroamb.com.br - (Finalizada)
+- Customizar Harness de IA com as informações e identidade visual da Filtroamb
 - MCP Jira - (Finalizada)
 - Eliminar o EXP: Essa visão vem da Manu, mas para isso é necessário entender o cenário atual, quais setores ainda usam, levantar os requisitos, criar plano de migração.
-- Almoxerifado (Verificar APP): Victor vai levantar mais informações.
+- Almoxarifado (Verificar APP): Victor vai levantar mais informações.
 - Checklist dos veículos: Victor vai levantar os requisitos.
 - Mapa com oficinas.
 - Controle de manutenção: Victor vai levantar os requisitos.
 - Sistema da Portaria: Manu vai levantar os requisitos.
-- Treinamentos: Ideia original veio do Tony.
+- Treinamentos: Estruturação de trilhas de capacitação no app.
 - POP's (Procedimentos Operacionais Padrões): Para incluir no APP na área do colaborador.
-- API atualizada do SASCAR: Victor vai solicitar ao Tony.
+- API atualizada do SASCAR: Victor vai solicitar.
 - Passar o PRD para o Victor - (Finalizada - Disponível em [PRD.md](PRD.md))
 - Criar documentação do projeto - (Finalizada - Disponível em [README.md](README.md) e [PRD.md](PRD.md))

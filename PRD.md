@@ -1,11 +1,11 @@
 ---
 project: Escritório Virtual Filtroamb
 task: Documento de Requisitos do Produto (PRD)
-version: 1.0.0
+version: 1.1.0
 developer: Rodrigo Machado Meurer
 requester: Denilson de Souza e Graziela de Souza
 sector: Administrativo / Frota / Tecnologia
-collaborators: Nilson Gama, Jairo, Alex, Vitor, Manu, Victor
+collaborators: Nilsom Gama, Jairo, Alex, Victor
 date: 25/08/2026
 status: Aprovado para Planejamento
 ---
@@ -13,16 +13,16 @@ status: Aprovado para Planejamento
 # Documento de Requisitos do Produto (PRD)
 ## Escritório Virtual Filtroamb (EVF)
 
-> **Versão:** 1.0.0 | **Data:** 25/08/2026 | **Status:** Especificação Oficial de Produto  
+> **Versão:** 1.1.0 | **Data:** 25/08/2026 | **Status:** Especificação Oficial de Produto  
 > **Líder Técnico:** Rodrigo Machado Meurer | **Patrocinadores:** Denilson de Souza e Graziela de Souza
 
 ---
 
 ## Sumário Executivo
 
-O **Escritório Virtual Filtroamb (EVF)** é uma plataforma unificada (Web Admin + App Mobile) que consolida as ferramentas operacionais, administrativas e de suporte da Filtroamb em um ecossistema inteligente e centralizado. 
+O **Escritório Virtual Filtroamb (EVF)** será uma plataforma unificada (Web Admin + App Mobile) que consolidará as ferramentas operacionais, administrativas e de suporte da Filtroamb em um ecossistema inteligente e centralizado. 
 
-O EVF elimina a fragmentação de ferramentas externas e formulários manuais, posicionando o colaborador no centro da experiência digital através de automações de processos (**n8n**), integração com sistemas legados e corporativos via **Model Context Protocol (MCP)** e uma camada transversal de Inteligência Artificial orientada a **GraphRAG (PGVector + Neo4j)**.
+O EVF eliminará a fragmentação de ferramentas externas e formulários manuais, posicionando o colaborador no centro da experiência digital através de automações de processos (**n8n**), integração com sistemas legados e corporativos via **Model Context Protocol (MCP)** e uma camada transversal de Inteligência Artificial orientada a **GraphRAG (PGVector + Neo4j)** e modelos locais.
 
 ```mermaid
 graph LR
@@ -32,7 +32,7 @@ graph LR
     end
 
     subgraph EVF_Platform ["Plataforma EVF"]
-        Mobile[📱 App Mobile React Native]
+        Mobile[📱 App Mobile React Native (em estudos)]
         Web[💻 Web Admin Next.js 15]
         AI[🤖 Filtroamb Copilot GraphRAG]
     end
@@ -45,7 +45,7 @@ graph LR
     end
 
     subgraph Enterprise ["Sistemas Corporativos"]
-        Vision[ERP Vision / Oracle]
+        Vision[ERP Vision]
         Sascar[SASCAR Telemetria]
         Jira[Jira Cloud]
     end
@@ -131,7 +131,6 @@ mindmap
       Ficha_EPI[Ficha de EPI com Assinatura Digital]
     EP07_IA_GraphRAG[Épico 7: IA & Copilot]
       Busca_Vetorial[PGVector Embeddings]
-      Grafo_Neo4j[Grafo de POPs e Entidades]
       Copilot_UI[Filtroamb Copilot]
     EP08_Cockpit[Épico 8: Dashboards & KPIs]
       Painel_Frota[Cockpit de Frota e Custos]
@@ -143,7 +142,7 @@ mindmap
 ### ÉPICO 01: Plataforma Núcleo, Autenticação e Perfis (RBAC & RLS)
 
 #### RF-01.1 — Autenticação Unificada
-- **Descrição:** O sistema deve fornecer login único via e-mail corporativo ou matrícula/CPF com senha criptografada e suporte a 2FA (TOTP).
+- **Descrição:** O sistema fornecerá login único via e-mail corporativo ou matrícula/CPF com senha criptografada e suporte a 2FA (TOTP).
 - **Critérios de Aceite (Gherkin):**
   ```gherkin
   Cenário: Login com credenciais válidas
@@ -155,27 +154,27 @@ mindmap
 
 #### RF-01.2 — Controle de Acesso Baseado em Papéis (RBAC) com PostgreSQL RLS
 - **Papéis:** `DIRETORIA`, `GESTOR_FROTA`, `PORTARIA`, `ALMOXARIFADO`, `COLABORADOR_CAMPO`, `ADMIN_TI`.
-- **Regra RLS:** Nenhuma linha de tabela pode ser consultada ou editada sem correspondência estrita com a política RLS vinculada ao `auth.uid()` e `role`.
+- **Regra RLS:** Nenhuma linha de tabela poderá ser consultada ou editada sem correspondência estrita com a política RLS vinculada ao `auth.uid()` e `role`.
 
 ---
 
 ### ÉPICO 02: Hub do Colaborador, POPs e Trilhas de Treinamento
 
 #### RF-02.1 — Visualizador de POPs (Procedimentos Operacionais Padrão)
-- **Descrição:** O colaborador deve visualizar todos os POPs homologados da empresa com busca rápida por palavras-chave ou navegação por setor.
+- **Descrição:** O colaborador visualizará todos os POPs homologados da empresa com busca rápida por palavras-chave ou navegação por setor.
 - **Funcionalidades:**
   - Versão mobile otimizada para leitura offline.
   - Botão de "Declaro que li e compreendi este procedimento" com registro de data/hora e IP.
 
 #### RF-02.2 — Trilhas de Treinamento e Microlearning
-- **Descrição:** Módulo de capacitação contendo vídeos curtos (hospedados no Supabase Storage), questionários de fixação e emissão de certificado digital interno.
+- **Descrição:** Módulo de capacitação conterá vídeos curtos (hospedados no Supabase Storage), questionários de fixação e emissão de certificado digital interno.
 
 ---
 
 ### ÉPICO 03: Gestão de Frota & Logística (Substituição EXP)
 
 #### RF-03.1 — Checklist Digital Veicular
-- **Descrição:** Inspeção estruturada pré-viagem e pós-viagem no App Mobile.
+- **Descrição:** Realização de inspeção estruturada pré-viagem e pós-viagem no App Mobile.
 - **Itens do Checklist:** Nível de combustível, quilometragem inicial/final, calibração/estado dos pneus, nível de óleo/arrefecimento, documentação do veículo (CRLV), luzes/setas, estepe/ferramentas e fotos obrigatórias dos 4 ângulos do veículo.
 - **Critérios de Aceite:**
   ```gherkin
@@ -187,7 +186,7 @@ mindmap
   ```
 
 #### RF-03.2 — Mapa Interativo de Oficinas Credenciadas
-- **Descrição:** Mapa integrado com suporte a GPS mostrando oficinas mecânicas, autoelétricas, postos credenciados e guinchos parceiros em um raio de proximidade do condutor.
+- **Descrição:** Mapa integrado com suporte a GPS apresentará oficinas mecânicas, autoelétricas, postos credenciados e guinchos parceiros em um raio de proximidade do condutor.
 
 #### RF-03.3 — Gestão de Ordens de Serviço (OS) de Manutenção
 - **Descrição:** Fluxo de abertura, cotação, aprovação e fechamento de manutenções preventivas e corretivas com upload de notas fiscais e relatórios técnicos.
@@ -197,18 +196,18 @@ mindmap
 ### ÉPICO 04: Telemetria & Integração SASCAR
 
 #### RF-04.1 — Ingestão Contínua de Odômetro e Localização
-- **Descrição:** O motor de automação (n8n) deve consumir a API da SASCAR a cada 15 minutos (ou via Webhook de ignição) para atualizar a quilometragem acumulada de cada veículo na tabela `veiculos`.
+- **Descrição:** O motor de automação (n8n) consumirá a API da SASCAR a cada 15 minutos (ou via Webhook de ignição) para atualizar a quilometragem acumulada de cada veículo na tabela `veiculos`.
 
 #### RF-04.2 — Disparo de Manutenção Preditiva por KM
-- **Regra de Negócio:** Quando `km_atual >= km_ultima_revisao + km_intervalo_revisao - 500km`, o sistema agenda automaticamente uma OS preventiva e alerta o gestor de frota.
+- **Regra de Negócio:** Quando `km_atual >= km_ultima_revisao + km_intervalo_revisao - 500km`, o sistema agendará automaticamente uma OS preventiva e alertará o gestor de frota.
 
 ---
 
 ### ÉPICO 05: Sistema de Portaria & Controle de Acessos
 
 #### RF-05.1 — Registro Rápido de Entrada/Saída de Veículos
-- **Descrição:** Interface simplificada para tablet/smartphone na guarita para registrar entrada e saída de veículos da frota por leitura de placa (OCR) ou seleção rápida da frota ativa.
-- **Validação:** Não permite saída de veículo sem checklist válido nas últimas 12 horas.
+- **Descrição:** Interface simplificada para tablet/smartphone na guarita permitirá registrar entrada e saída de veículos da frota por leitura de placa (OCR) ou seleção rápida da frota ativa.
+- **Validação:** Não permitirá saída de veículo sem checklist válido nas últimas 12 horas.
 
 #### RF-05.2 — Controle de Visitantes e Prestadores
 - **Descrição:** Cadastro de visitantes com captura de foto do documento, indicação do setor de destino e registro de crachá provisório.
@@ -218,22 +217,36 @@ mindmap
 ### ÉPICO 06: Almoxarifado Digital & Gestão de EPIs
 
 #### RF-06.1 — Ficha de EPI Digital com Assinatura na Tela
-- **Descrição:** O almoxarife registra a entrega de botina, luva, óculos ou máscara com leitura do código de barras do CA (Certificado de Aprovação), e o colaborador assina digitalmente com o dedo na tela do dispositivo.
+- **Descrição:** O almoxarife registrará a entrega de botina, luva, óculos ou máscara com leitura do código de barras do CA (Certificado de Aprovação), e o colaborador assinará digitalmente com o dedo na tela do dispositivo.
 - **Validade Jurídica:** Geração de PDF assinado com hash criptográfico SHA-256 e arquivamento no Supabase Storage.
 
 #### RF-06.2 — Integração de Baixa com ERP Vision via MCP
-- **Descrição:** Toda saída confirmada dispara um comando via conector MCP para atualizar o saldo de estoque no ERP Vision.
+- **Descrição:** Toda saída confirmada disparará um comando via conector MCP para atualizar o saldo de estoque no ERP Vision.
 
 ---
 
-### ÉPICO 07: Camada de Inteligência Transversal (GraphRAG & Copilot)
+### ÉPICO 07: Camada de Inteligência Transversal (GraphRAG, Modelos Locais & Copilot)
 
-#### RF-07.1 — Indexação Vetorial e Grafo de Conhecimento
-- **PGVector:** Armazena embeddings textuais de POPs, manuais e políticas corporativas.
-- **Neo4j:** Mapeia relacionamentos complexos: `(:Colaborador)-[:PERTENCE_AO]->(:Setor)-[:EXECUTA]->(:Processo)-[:REGULADO_POR]->(:POP)`.
+#### RF-07.1 — Modelos Locais & Privacidade de Dados
+- **Infraestrutura On-Premise:** A Filtroamb desenvolverá seus próprios modelos de IA executados em servidores locais via **Ollama**.
+- **Segurança de Dados Sensíveis:** Todos os dados corporativos, financeiros, operacionais e de clientes serão processados exclusivamente em ambiente local, sem trafegar para APIs externas de IA.
+- **Status da Arquitetura & Hardware:** A equipe de tecnologia está desenvolvendo a arquitetura da camada de IA e realizando orçamento de upgrade de hardware no servidor local dedicado à execução dos modelos.
+- **Aplicações no Dia a Dia:**
+  - **Automação e Validação de Informações:** Verificação inteligente de formulários, checklists e processos operacionais.
+  - **Análise de Dados:** Geração de insights operacionais e financeiros com dashboards inteligentes.
+  - **Atendimento ao Cliente:** Assistentes inteligentes para direcionamento e resolução automatizada de demandas.
 
-#### RF-07.2 — Filtroamb Copilot (Chatbot Assistente no App & Web)
-- **Descrição:** Interface conversacional acessível em todas as telas onde o colaborador pergunta dúvidas e recebe respostas precisas, citando a fonte oficial do documento e permitindo disparar ações (ex: *"Copilot, abra um chamado de revisão para a van placa ABC-1234"*).
+#### RF-07.2 — Indexação Vetorial e Grafo de Conhecimento (GraphRAG)
+- **PGVector:** Armazenará embeddings textuais de POPs, manuais e políticas corporativas.
+- **Neo4j:** Mapeará relacionamentos complexos: `(:Colaborador)-[:PERTENCE_AO]->(:Setor)-[:EXECUTA]->(:Processo)-[:REGULADO_POR]->(:POP)`.
+
+#### RF-07.3 — Filtroamb Copilot & Protocolo MCP
+- **Interface Conversacional:** Assistente inteligente acessível no App e Web Admin onde o colaborador perguntará dúvidas e receberá respostas precisas citando a fonte oficial do documento.
+- **Conectores MCP (Model Context Protocol):**
+  - `MCP Localhost Sequential Thinking`: Capacidades cognitivas de reflexão encadeada e busca semântica vetorial locais (Configurado).
+  - `MCP Jira`: Leitura e escrita de tarefas e backlog (Configurado).
+  - `MCP ERP (Vision)`: Integração com ERP corporativo (A implementar — desenvolvido pelo Jairo).
+  - `MCP Supabase` & `MCP N8N`: Conectores de banco e automações (A implementar).
 
 ---
 
