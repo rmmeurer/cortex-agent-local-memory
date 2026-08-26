@@ -46,6 +46,49 @@ rastreabilidade do [README §13.3](README.md#133-rastreabilidade-de-tarefas).
 - Cada harness lê sua **própria** configuração de MCP. Um servidor habilitado no Gemini CLI não está disponível
   no Claude Code. Ao registrar um MCP, declare em qual harness ele foi habilitado.
 
+## Protocolo de Memória e Sessão (MCP localhost-sequential-thinking)
+
+O MCP `localhost-sequential-thinking` é uma **peça de memória persistente** do agente. Seu uso é
+**obrigatório e proativo** em todas as sessões de trabalho neste repositório.
+
+### Início de sessão — sempre fazer:
+
+1. Chamar `memory_search` com palavras-chave do tema atual para recuperar planos, análises e decisões
+   arquiteturais relevantes de sessões anteriores.
+2. Se houver um plano em andamento para a tarefa, carregá-lo via `memory_search` ou `memory_list` antes
+   de qualquer ação de codificação ou planejamento.
+
+### Durante tarefas complexas — sempre fazer:
+
+- Usar `sequentialthinking` para todo raciocínio de múltiplos passos, análise de impacto ou tomada de
+  decisão arquitetural. Cada thought é salvo automaticamente no LanceDB.
+- Para problemas que exijam planejamento: use `concise-planning` ou `writing-plans` **em conjunto** com
+  `sequentialthinking` — o raciocínio fica no MCP; o plano textual fica em arquivo Markdown.
+
+### Encerramento de sessão ou conclusão de tarefa — sempre fazer:
+
+- Salvar plano atualizado, decisão arquitetural, resumo de sessão ou lista de próximas ações com
+  `memory_store`. Use os tipos apropriados:
+
+  | Tipo | Quando usar |
+  | :--- | :--- |
+  | `plan` | Plano de implementação em andamento ou concluído |
+  | `analysis` | Análise técnica, diagnóstico de bug, comparação de alternativas |
+  | `tasklist` | Lista de próximas ações, pendências de sessão |
+  | `note` | Decisão arquitetural, contexto de negócio, instrução de harness |
+  | `thought` | Raciocínio livre, hipóteses, brainstorming |
+
+> [!IMPORTANT]
+> Memórias não são salvas automaticamente. O agente **deve chamar `memory_store` explicitamente** ao
+> encerrar qualquer trabalho relevante. Sessões sem encerramento formal perdem contexto.
+
+### Regras de qualidade para memórias:
+
+- **Títulos descritivos:** `"Decisão — Auth por Supabase vs. Clerk"`, não `"nota 1"`.
+- **Tags semânticas:** sempre incluir área (`auth`, `mcp`, `frota`, `database`) e status (`em-andamento`,
+  `concluido`, `bloqueado`).
+- **sessionId:** use o identificador da conversa ou task quando disponível para agrupar memórias.
+
 ## Documentos de Referência
 
 | Documento | Quando consultar |
@@ -55,3 +98,4 @@ rastreabilidade do [README §13.3](README.md#133-rastreabilidade-de-tarefas).
 | [BACKLOG.md](BACKLOG.md) | Pendências em aberto, responsáveis, prioridades e critérios de aceite |
 | [frota.md](frota.md) | Ata da primeira reunião com o setor de Frota |
 | [.agents/rules/skill-routing-protocol.md](.agents/rules/skill-routing-protocol.md) | Matriz domínio → skills |
+| [localhost-sequential-thinking/README.md](localhost-sequential-thinking/README.md) | Documentação do servidor MCP local (setup, ferramentas, dashboard) |

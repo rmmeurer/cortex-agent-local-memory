@@ -1,0 +1,39 @@
+# ───────────────────────────────────────────────
+# Node
+# ───────────────────────────────────────────────
+node_modules/
+localhost-sequential-thinking/node_modules/
+
+# Build artifacts — removidos para forçar build local limpo
+# Se quiser manter o dist versionado, comente as linhas abaixo
+# localhost-sequential-thinking/dist/
+
+# LanceDB e memórias — dados locais, nunca versionar
+localhost-sequential-thinking/data/
+
+# ───────────────────────────────────────────────
+# Ambiente e segredos
+# ───────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ───────────────────────────────────────────────
+# Sistema operacional
+# ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ───────────────────────────────────────────────
+# IDEs e editores
+# ───────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ───────────────────────────────────────────────
+# Logs
+# ───────────────────────────────────────────────
+*.log
+npm-debug.log*

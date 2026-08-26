@@ -1,12 +1,11 @@
 {
   "mcpServers": {
-    "sequential-thinking": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-sequential-thinking"
-      ],
-      "env": {}
+    "localhost-sequential-thinking": {
+      "command": "node",
+      "args": ["./localhost-sequential-thinking/dist/index.js"],
+      "env": {
+        "DATA_DIR": "./localhost-sequential-thinking/data"
+      }
     }
   }
 }

@@ -39,6 +39,7 @@ Antes de planejar, documentar, desenhar arquitetura ou escrever código:
 | **Transações Distribuídas (ERP ↔ HUB)** | `saga-orchestration`, `workflow-orchestration-patterns`, `openapi-spec-generation` |
 | **Documentação & Base de Conhecimento** | `documentation`, `readme`, `wiki-page-writer`, `docs-architect`, `openapi-spec-generation` |
 | **Adoção, Onboarding & UX Comportamental** | `onboarding-psychologist`, `ux-persuasion-engineer`, `product-inventor` |
+| **Memória Persistente de Sessão** | `memory_search` (início) → `sequentialthinking` (raciocínio) → `memory_store` (encerramento) |
 | **Orquestração de Agentes & Contexto** | `subagent-orchestrator`, `subagent-driven-development`, `context-window-management`, `prompt-caching`, `agent-memory-systems` |
 
 ---
