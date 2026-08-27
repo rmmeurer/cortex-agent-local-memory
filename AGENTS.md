@@ -46,9 +46,9 @@ rastreabilidade do [README §13.3](README.md#133-rastreabilidade-de-tarefas).
 - Cada harness lê sua **própria** configuração de MCP. Um servidor habilitado no Gemini CLI não está disponível
   no Claude Code. Ao registrar um MCP, declare em qual harness ele foi habilitado.
 
-## Protocolo de Memória e Sessão (MCP localhost-sequential-thinking)
+## Protocolo de Memória e Sessão (MCP mcp-sequential-thinking)
 
-O MCP `localhost-sequential-thinking` é uma **peça de memória persistente** do agente. Seu uso é
+O MCP `mcp-sequential-thinking` é uma **peça de memória persistente** do agente. Seu uso é
 **obrigatório e proativo** em todas as sessões de trabalho neste repositório.
 
 ### Início de sessão — sempre fazer:
@@ -98,4 +98,4 @@ O MCP `localhost-sequential-thinking` é uma **peça de memória persistente** d
 | [BACKLOG.md](BACKLOG.md) | Pendências em aberto, responsáveis, prioridades e critérios de aceite |
 | [frota.md](frota.md) | Ata da primeira reunião com o setor de Frota |
 | [.agents/rules/skill-routing-protocol.md](.agents/rules/skill-routing-protocol.md) | Matriz domínio → skills |
-| [localhost-sequential-thinking/README.md](localhost-sequential-thinking/README.md) | Documentação do servidor MCP local (setup, ferramentas, dashboard) |
+| [mcp-sequential-thinking/README.md](mcp-sequential-thinking/README.md) | Documentação do servidor MCP local (setup, ferramentas, dashboard) |
