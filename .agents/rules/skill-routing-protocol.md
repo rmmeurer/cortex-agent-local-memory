@@ -56,7 +56,7 @@ Se uma nova demanda surgir sem cobertura completa nas skills instaladas em `.age
 ## 4. Registro de Instalações
 
 Catálogo global verificado: `C:\Users\USER\.gemini\config\skills` (1.453 skills disponíveis).
-Catálogo local do projeto: `.agents/skills/` (100 skills instaladas).
+Catálogo local do projeto: `.agents/skills/` (129 skills instaladas).
 
 **Instaladas em 25/08/2026** (estavam citadas na matriz mas ausentes do catálogo local):
 `react-patterns`, `database-design`, `test-driven-development`, `lint-and-validate`, `systematic-debugging`.

@@ -1,157 +1,647 @@
 [
   {
+    "name": "agent-manager-skill",
+    "description": "\"Manage multiple local CLI agents via tmux sessions (start/stop/monitor/assign) with cron-friendly scheduling.\"",
+    "path": "skills/agent-manager-skill/SKILL.md"
+  },
+  {
+    "name": "agent-memory-systems",
+    "description": "\"Memory is the cornerstone of intelligent agents. Without it, every   interaction starts from zero. This skill covers the architecture of agent   memory: short-term (context window), long-term (vector stores), and the   cognitive architectures that organize them.\"",
+    "path": "skills/agent-memory-systems/SKILL.md"
+  },
+  {
     "name": "agent-tool-builder",
-    "path": ".agents/skills/agent-tool-builder/SKILL.md",
-    "description": "Tools are how AI agents interact with the world. A well-designed"
+    "description": "Tools are how AI agents interact with the world. A well-designed   tool is the difference between an agent that works and one that hallucinates,   fails silently, or costs 10x more tokens than necessary. This skill covers   tool design from schema to error handling.",
+    "path": "skills/agent-tool-builder/SKILL.md"
   },
   {
     "name": "agents-generator",
-    "path": ".agents/skills/agents-generator/SKILL.md",
-    "description": "Generate project-specific AGENTS.md and companion rules by analyzing a codebase. Supports full, minimal, update, and dry-run modes with package-manager detection, monorepos, backups, managed blocks, confidence scoring, and command validation."
+    "description": "\"Generate project-specific AGENTS.md and companion rules by analyzing a codebase. Supports full, minimal, update, and dry-run modes with package-manager detection, monorepos, backups, managed blocks, confidence scoring, and command validation.\"",
+    "path": "skills/agents-generator/SKILL.md"
   },
   {
     "name": "ai-agent-development",
-    "path": ".agents/skills/ai-agent-development/SKILL.md",
-    "description": "AI agent development workflow for building autonomous agents, multi-agent systems, and agent orchestration with CrewAI, LangGraph, and custom agents."
+    "description": "\"AI agent development workflow for building autonomous agents, multi-agent systems, and agent orchestration with CrewAI, LangGraph, and custom agents.\"",
+    "path": "skills/ai-agent-development/SKILL.md"
   },
   {
     "name": "ai-agents-architect",
-    "path": ".agents/skills/ai-agents-architect/SKILL.md",
-    "description": "Expert in designing and building autonomous AI agents. Masters tool"
+    "description": "Expert in designing and building autonomous AI agents. Masters tool   use, memory systems, planning strategies, and multi-agent orchestration.",
+    "path": "skills/ai-agents-architect/SKILL.md"
+  },
+  {
+    "name": "ai-product",
+    "description": "Every product will be AI-powered. The question is whether you'll   build it right or ship a demo that falls apart in production.",
+    "path": "skills/ai-product/SKILL.md"
   },
   {
     "name": "analytics-product",
-    "path": ".agents/skills/analytics-product/SKILL.md",
-    "description": "Analytics de produto — PostHog, Mixpanel, eventos, funnels, cohorts, retencao, north star metric, OKRs e dashboards de produto."
+    "description": "\"Analytics de produto \u2014 PostHog, Mixpanel, eventos, funnels, cohorts, retencao, north star metric, OKRs e dashboards de produto.\"",
+    "path": "skills/analytics-product/SKILL.md"
   },
   {
     "name": "analytics-tracking",
-    "path": ".agents/skills/analytics-tracking/SKILL.md",
-    "description": "Design, audit, and improve analytics tracking systems that produce reliable, decision-ready data."
+    "description": "Design, audit, and improve analytics tracking systems that produce reliable, decision-ready data.",
+    "path": "skills/analytics-tracking/SKILL.md"
+  },
+  {
+    "name": "architecture-decision-records",
+    "description": "\"Comprehensive patterns for creating, maintaining, and managing Architecture Decision Records (ADRs) that capture the context and rationale behind significant technical decisions.\"",
+    "path": "skills/architecture-decision-records/SKILL.md"
   },
   {
     "name": "audit-skills",
-    "path": ".agents/skills/audit-skills/SKILL.md",
-    "description": "Expert security auditor for AI Skills and Bundles. Performs non-intrusive static analysis to identify malicious patterns, data leaks, system stability risks, and obfuscated payloads across Windows, macOS, Linux/Unix, and Mobile (Android/iOS)."
+    "description": "\"Expert security auditor for AI Skills and Bundles. Performs non-intrusive static analysis to identify malicious patterns, data leaks, system stability risks, and obfuscated payloads across Windows, macOS, Linux/Unix, and Mobile (Android/iOS).\"",
+    "path": "skills/audit-skills/SKILL.md"
+  },
+  {
+    "name": "auth-implementation-patterns",
+    "description": "\"Build secure, scalable authentication and authorization systems using industry-standard patterns and modern best practices.\"",
+    "path": "skills/auth-implementation-patterns/SKILL.md"
+  },
+  {
+    "name": "axiom",
+    "description": "\"First-principles assumption auditor. Classifies each hidden assumption (fact / convention / belief / interest-driven), ranks by fragility \u00d7 impact, and rebuilds conclusions from verified premises. Bilingual: auto-detects Chinese or English.\"",
+    "path": "skills/axiom/SKILL.md"
+  },
+  {
+    "name": "bdistill-behavioral-xray",
+    "description": "\"X-ray any AI model's behavioral patterns \u2014 refusal boundaries, hallucination tendencies, reasoning style, formatting defaults. No API key needed.\"",
+    "path": "skills/bdistill-behavioral-xray/SKILL.md"
+  },
+  {
+    "name": "bdistill-knowledge-extraction",
+    "description": "\"Extract structured domain knowledge from AI models in-session or from local open-source models via Ollama. No API key needed.\"",
+    "path": "skills/bdistill-knowledge-extraction/SKILL.md"
   },
   {
     "name": "blueprint",
-    "path": ".agents/skills/blueprint/SKILL.md",
-    "description": "Turn a one-line objective into a step-by-step construction plan any coding agent can execute cold. Each step has a self-contained context brief — a fresh agent in a new session can pick up any step without reading prior steps."
+    "description": "\"Turn a one-line objective into a step-by-step construction plan any coding agent can execute cold. Each step has a self-contained context brief \u2014 a fresh agent in a new session can pick up any step without reading prior steps.\"",
+    "path": "skills/blueprint/SKILL.md"
   },
   {
     "name": "brainstorming",
-    "path": ".agents/skills/brainstorming/SKILL.md",
-    "description": "Use before creative or constructive work (features, architecture, behavior). Transforms vague ideas into validated designs through disciplined reasoning and collaboration."
+    "description": "\"Use before creative or constructive work (features, architecture, behavior). Transforms vague ideas into validated designs through disciplined reasoning and collaboration.\"",
+    "path": "skills/brainstorming/SKILL.md"
   },
   {
     "name": "business-analyst",
-    "path": ".agents/skills/business-analyst/SKILL.md",
-    "description": "Master modern business analysis with AI-powered analytics, real-time dashboards, and data-driven insights. Build comprehensive KPI frameworks, predictive models, and strategic recommendations."
+    "description": "Master modern business analysis with AI-powered analytics, real-time dashboards, and data-driven insights. Build comprehensive KPI frameworks, predictive models, and strategic recommendations.",
+    "path": "skills/business-analyst/SKILL.md"
   },
   {
     "name": "c4-architecture-c4-architecture",
-    "path": ".agents/skills/c4-architecture-c4-architecture/SKILL.md",
-    "description": "Generate comprehensive C4 architecture documentation for an existing repository/codebase using a bottom-up analysis approach."
+    "description": "\"Generate comprehensive C4 architecture documentation for an existing repository/codebase using a bottom-up analysis approach.\"",
+    "path": "skills/c4-architecture-c4-architecture/SKILL.md"
+  },
+  {
+    "name": "c4-code",
+    "description": "Expert C4 Code-level documentation specialist. Analyzes code directories to create comprehensive C4 code-level documentation including function signatures, arguments, dependencies, and code structure.",
+    "path": "skills/c4-code/SKILL.md"
+  },
+  {
+    "name": "c4-component",
+    "description": "Expert C4 Component-level documentation specialist. Synthesizes C4 Code-level documentation into Component-level architecture, defining component boundaries, interfaces, and relationships.",
+    "path": "skills/c4-component/SKILL.md"
+  },
+  {
+    "name": "c4-container",
+    "description": "Expert C4 Container-level documentation specialist.",
+    "path": "skills/c4-container/SKILL.md"
+  },
+  {
+    "name": "c4-context",
+    "description": "Expert C4 Context-level documentation specialist. Creates high-level system context diagrams, documents personas, user journeys, system features, and external dependencies.",
+    "path": "skills/c4-context/SKILL.md"
+  },
+  {
+    "name": "claimable-postgres",
+    "description": "Provision instant temporary Postgres databases via Claimable Postgres by Neon (pg.new). No login or credit card required. Use for quick Postgres environments and throwaway DATABASE_URL for prototyping.",
+    "path": "skills/claimable-postgres/SKILL.md"
+  },
+  {
+    "name": "computer-vision-expert",
+    "description": "\"SOTA Computer Vision Expert (2026). Specialized in YOLO26, Segment Anything 3 (SAM 3), Vision Language Models, and real-time spatial analysis.\"",
+    "path": "skills/computer-vision-expert/SKILL.md"
   },
   {
     "name": "concise-planning",
-    "path": ".agents/skills/concise-planning/SKILL.md",
-    "description": "Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist."
+    "description": "\"Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist.\"",
+    "path": "skills/concise-planning/SKILL.md"
+  },
+  {
+    "name": "conductor-implement",
+    "description": "\"Execute tasks from a track's implementation plan following TDD workflow\"",
+    "path": "skills/conductor-implement/SKILL.md"
+  },
+  {
+    "name": "conductor-manage",
+    "description": "\"Manage track lifecycle: archive, restore, delete, rename, and cleanup\"",
+    "path": "skills/conductor-manage/SKILL.md"
+  },
+  {
+    "name": "conductor-new-track",
+    "description": "\"Create a new track with specification and phased implementation plan\"",
+    "path": "skills/conductor-new-track/SKILL.md"
+  },
+  {
+    "name": "conductor-setup",
+    "description": "Configure a Rails project to work with Conductor (parallel coding agents) allowed-tools: Bash(chmod *), Bash(bundle *), Bash(npm *), Bash(script/server)",
+    "path": "skills/conductor-setup/SKILL.md"
+  },
+  {
+    "name": "conductor-status",
+    "description": "\"Display project status, active tracks, and next actions\"",
+    "path": "skills/conductor-status/SKILL.md"
+  },
+  {
+    "name": "context-window-management",
+    "description": "Strategies for managing LLM context windows including   summarization, trimming, routing, and avoiding context rot",
+    "path": "skills/context-window-management/SKILL.md"
+  },
+  {
+    "name": "database-design",
+    "description": "\"Database design principles and decision-making. Schema design, indexing strategy, ORM selection, serverless databases.\"",
+    "path": "skills/database-design/SKILL.md"
   },
   {
     "name": "decision-navigator",
-    "path": ".agents/skills/decision-navigator/SKILL.md",
-    "description": "Guide stuck or overwhelmed users through targeted branching questions until they reach concrete next steps."
+    "description": "\"Guide stuck or overwhelmed users through targeted branching questions until they reach concrete next steps.\"",
+    "path": "skills/decision-navigator/SKILL.md"
+  },
+  {
+    "name": "deep-research",
+    "description": "\"Run autonomous research tasks that plan, search, read, and synthesize information into comprehensive reports.\"",
+    "path": "skills/deep-research/SKILL.md"
+  },
+  {
+    "name": "deployment-procedures",
+    "description": "\"Production deployment principles and decision-making. Safe deployment workflows, rollback strategies, and verification. Teaches thinking, not scripts.\"",
+    "path": "skills/deployment-procedures/SKILL.md"
+  },
+  {
+    "name": "design-md",
+    "description": "\"Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files\"",
+    "path": "skills/design-md/SKILL.md"
+  },
+  {
+    "name": "diary",
+    "description": "\"Unified Diary System: A context-preserving automated logger for multi-project development.\"",
+    "path": "skills/diary/SKILL.md"
+  },
+  {
+    "name": "docker-expert",
+    "description": "\"You are an advanced Docker containerization expert with comprehensive, practical knowledge of container optimization, security hardening, multi-stage builds, orchestration patterns, and production deployment strategies based on current industry best practices.\"",
+    "path": "skills/docker-expert/SKILL.md"
   },
   {
     "name": "docs-architect",
-    "path": ".agents/skills/docs-architect/SKILL.md",
-    "description": "Creates comprehensive technical documentation from existing codebases. Analyzes architecture, design patterns, and implementation details to produce long-form technical manuals and ebooks."
+    "description": "Creates comprehensive technical documentation from existing codebases. Analyzes architecture, design patterns, and implementation details to produce long-form technical manuals and ebooks.",
+    "path": "skills/docs-architect/SKILL.md"
+  },
+  {
+    "name": "documentation",
+    "description": "\"Documentation generation workflow covering API docs, architecture docs, README files, code comments, and technical writing.\"",
+    "path": "skills/documentation/SKILL.md"
   },
   {
     "name": "documentation-and-adrs",
-    "path": ".agents/skills/documentation-and-adrs/SKILL.md",
-    "description": "Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to understand the codebase."
+    "description": "Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to understand the codebase.",
+    "path": "skills/documentation-and-adrs/SKILL.md"
   },
   {
     "name": "doubt-driven-development",
-    "path": ".agents/skills/doubt-driven-development/SKILL.md",
-    "description": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when correctness matters more than speed, when working in unfamiliar code, when stakes are high (production, security-sensitive logic, irreversible operations), or any time a confident..."
+    "description": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when correctness matters more than speed, when working in unfamiliar code, when stakes are high (production, security-sensitive logic, irreversible operations), or any time a confident...",
+    "path": "skills/doubt-driven-development/SKILL.md"
+  },
+  {
+    "name": "drizzle-orm-expert",
+    "description": "\"Expert in Drizzle ORM for TypeScript \u2014 schema design, relational queries, migrations, and serverless database integration. Use when building type-safe database layers with Drizzle.\"",
+    "path": "skills/drizzle-orm-expert/SKILL.md"
+  },
+  {
+    "name": "embedding-strategies",
+    "description": "\"Guide to selecting and optimizing embedding models for vector search applications.\"",
+    "path": "skills/embedding-strategies/SKILL.md"
+  },
+  {
+    "name": "executing-plans",
+    "description": "\"Use when you have a written implementation plan to execute in a separate session with review checkpoints\"",
+    "path": "skills/executing-plans/SKILL.md"
   },
   {
     "name": "explain-like-socrates",
-    "path": ".agents/skills/explain-like-socrates/SKILL.md",
-    "description": "Explains concepts using Socratic-style dialogue. Use when the user asks to explain, teach or help understand a concept like socrates."
+    "description": ">   Explains concepts using Socratic-style dialogue. Use when the user asks to explain, teach or help understand a concept like socrates.",
+    "path": "skills/explain-like-socrates/SKILL.md"
+  },
+  {
+    "name": "frontend-design",
+    "description": "\"You are a frontend designer-engineer, not a layout generator.\"",
+    "path": "skills/frontend-design/SKILL.md"
+  },
+  {
+    "name": "grafana-dashboards",
+    "description": "\"Create and manage production-ready Grafana dashboards for comprehensive system observability.\"",
+    "path": "skills/grafana-dashboards/SKILL.md"
   },
   {
     "name": "grill-me",
-    "path": ".agents/skills/grill-me/SKILL.md",
-    "description": "A relentless interview to sharpen a plan or design."
+    "description": "A relentless interview to sharpen a plan or design. disable-model-invocation: true",
+    "path": "skills/grill-me/SKILL.md"
+  },
+  {
+    "name": "hybrid-cloud-networking",
+    "description": "\"Configure secure, high-performance connectivity between on-premises and cloud environments using VPN, Direct Connect, and ExpressRoute.\"",
+    "path": "skills/hybrid-cloud-networking/SKILL.md"
+  },
+  {
+    "name": "hybrid-search-implementation",
+    "description": "\"Combine vector and keyword search for improved retrieval. Use when implementing RAG systems, building search engines, or when neither approach alone provides sufficient recall.\"",
+    "path": "skills/hybrid-search-implementation/SKILL.md"
+  },
+  {
+    "name": "idea-darwin",
+    "description": "\"Darwinian idea evolution engine \u2014 toss rough ideas onto an evolution island, let them compete, crossbreed, and mutate through structured rounds to surface your strongest concepts.\"",
+    "path": "skills/idea-darwin/SKILL.md"
+  },
+  {
+    "name": "idea-os",
+    "description": "\"Five-phase pipeline (triage \u2192 clarify \u2192 research \u2192 PRD \u2192 plan) that turns a raw idea into four linked files: clarifying questions, deep research, a PRD with non-goals and metrics, and a phased execution plan with mermaid user journey and kill criteria.\"",
+    "path": "skills/idea-os/SKILL.md"
+  },
+  {
+    "name": "infinite-gratitude",
+    "description": "\"Multi-agent research skill for parallel research execution (10 agents, battle-tested with real case studies).\"",
+    "path": "skills/infinite-gratitude/SKILL.md"
+  },
+  {
+    "name": "jobs-to-be-done-analyst",
+    "description": "\"Uncover the functional, emotional and social jobs a user hires a product to do. Use when positioning features or anchoring product decisions in real user progress instead of feature requests.\"",
+    "path": "skills/jobs-to-be-done-analyst/SKILL.md"
+  },
+  {
+    "name": "kotler-macro-analyzer",
+    "description": "\"Professional PESTEL/SWOT analysis agent based on Kotler's methodology for strategic market audits.\"",
+    "path": "skills/kotler-macro-analyzer/SKILL.md"
+  },
+  {
+    "name": "kpi-dashboard-design",
+    "description": "\"Comprehensive patterns for designing effective Key Performance Indicator (KPI) dashboards that drive business decisions.\"",
+    "path": "skills/kpi-dashboard-design/SKILL.md"
+  },
+  {
+    "name": "kubernetes-architect",
+    "description": "Expert Kubernetes architect specializing in cloud-native infrastructure, advanced GitOps workflows (ArgoCD/Flux), and enterprise container orchestration.",
+    "path": "skills/kubernetes-architect/SKILL.md"
   },
   {
     "name": "legal-advisor",
-    "path": ".agents/skills/legal-advisor/SKILL.md",
-    "description": "Draft privacy policies, terms of service, disclaimers, and legal notices. Creates GDPR-compliant texts, cookie policies, and data processing agreements."
+    "description": "Draft privacy policies, terms of service, disclaimers, and legal notices. Creates GDPR-compliant texts, cookie policies, and data processing agreements.",
+    "path": "skills/legal-advisor/SKILL.md"
+  },
+  {
+    "name": "lint-and-validate",
+    "description": "\"MANDATORY: Run appropriate validation tools after EVERY code change. Do not finish a task until the code is error-free.\"",
+    "path": "skills/lint-and-validate/SKILL.md"
   },
   {
     "name": "llm-app-patterns",
-    "path": ".agents/skills/llm-app-patterns/SKILL.md",
-    "description": "Production-ready patterns for building LLM applications, inspired by [Dify](https://github.com/langgenius/dify) and industry best practices."
+    "description": "\"Production-ready patterns for building LLM applications, inspired by [Dify](https://github.com/langgenius/dify) and industry best practices.\"",
+    "path": "skills/llm-app-patterns/SKILL.md"
   },
   {
     "name": "llm-application-dev-langchain-agent",
-    "path": ".agents/skills/llm-application-dev-langchain-agent/SKILL.md",
-    "description": "You are an expert LangChain agent developer specializing in production-grade AI systems using LangChain 0.1+ and LangGraph."
+    "description": "\"You are an expert LangChain agent developer specializing in production-grade AI systems using LangChain 0.1+ and LangGraph.\"",
+    "path": "skills/llm-application-dev-langchain-agent/SKILL.md"
   },
   {
     "name": "llm-ops",
-    "path": ".agents/skills/llm-ops/SKILL.md",
-    "description": "LLM Operations -- RAG, embeddings, vector databases, fine-tuning, prompt engineering avancado, custos de LLM, evals de qualidade e arquiteturas de IA para producao."
+    "description": "\"LLM Operations -- RAG, embeddings, vector databases, fine-tuning, prompt engineering avancado, custos de LLM, evals de qualidade e arquiteturas de IA para producao.\"",
+    "path": "skills/llm-ops/SKILL.md"
   },
   {
     "name": "llm-prompt-optimizer",
-    "path": ".agents/skills/llm-prompt-optimizer/SKILL.md",
-    "description": "Use when improving prompts for any LLM. Applies proven prompt engineering techniques to boost output quality, reduce hallucinations, and cut token usage."
+    "description": "\"Use when improving prompts for any LLM. Applies proven prompt engineering techniques to boost output quality, reduce hallucinations, and cut token usage.\"",
+    "path": "skills/llm-prompt-optimizer/SKILL.md"
   },
   {
     "name": "llm-structured-output",
-    "path": ".agents/skills/llm-structured-output/SKILL.md",
-    "description": "Get reliable JSON, enums, and typed objects from LLMs using response_format, tool_use, and schema-constrained decoding across OpenAI, Anthropic, and Google APIs."
+    "description": ">   Get reliable JSON, enums, and typed objects from LLMs using response_format, tool_use, and schema-constrained decoding across OpenAI, Anthropic, and Google APIs.",
+    "path": "skills/llm-structured-output/SKILL.md"
+  },
+  {
+    "name": "local-llm-expert",
+    "description": "Master local LLM inference, model selection, VRAM optimization, and local deployment using Ollama, llama.cpp, vLLM, and LM Studio. Expert in quantization formats (GGUF, EXL2) and local AI privacy.",
+    "path": "skills/local-llm-expert/SKILL.md"
+  },
+  {
+    "name": "logic-lens",
+    "description": "\"AI-powered Claude Code skill that performs deep code review using formal logic and reasoning frameworks to detect bugs, anti-patterns, and security risks beyond what linters catch.\"",
+    "path": "skills/logic-lens/SKILL.md"
   },
   {
     "name": "manage-skills",
-    "path": ".agents/skills/manage-skills/SKILL.md",
-    "description": "Discover, list, create, edit, toggle, copy, move, and delete AI agent skills across 11 tools (Cursor, Claude, Agents, Windsurf, Copilot, Codex, Cline, Aider, Continue, Roo Code, Augment)"
+    "description": "Discover, list, create, edit, toggle, copy, move, and delete AI agent skills across 11 tools (Cursor, Claude, Agents, Windsurf, Copilot, Codex, Cline, Aider, Continue, Roo Code, Augment)",
+    "path": "skills/manage-skills/SKILL.md"
   },
   {
     "name": "mcp-builder",
-    "path": ".agents/skills/mcp-builder/SKILL.md",
-    "description": "Create MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. The quality of an MCP server is measured by how well it enables LLMs to accomplish real-world tasks."
+    "description": "\"Create MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. The quality of an MCP server is measured by how well it enables LLMs to accomplish real-world tasks.\"",
+    "path": "skills/mcp-builder/SKILL.md"
   },
   {
     "name": "mcp-tool-developer",
-    "path": ".agents/skills/mcp-tool-developer/SKILL.md",
-    "description": "Build Model Context Protocol (MCP) servers and tools from scratch. Full-stack MCP development with TypeScript/Python, testing, deployment, and registry publishing."
+    "description": "\"Build Model Context Protocol (MCP) servers and tools from scratch. Full-stack MCP development with TypeScript/Python, testing, deployment, and registry publishing.\"",
+    "path": "skills/mcp-tool-developer/SKILL.md"
+  },
+  {
+    "name": "micro-saas-launcher",
+    "description": "Expert in launching small, focused SaaS products fast - the indie   hacker approach to building profitable software. Covers idea validation, MVP   development, pricing, launch strategies, and growing to sustainable revenue.   Ship in weeks, not months.",
+    "path": "skills/micro-saas-launcher/SKILL.md"
+  },
+  {
+    "name": "mobile-design",
+    "description": "\"(Mobile-First \u00b7 Touch-First \u00b7 Platform-Respectful)\"",
+    "path": "skills/mobile-design/SKILL.md"
+  },
+  {
+    "name": "multi-agent-architect",
+    "description": "\"Design and optimize production-grade multi-agent systems with LangGraph, LangChain, and DeepAgents for complex AI workflows.\"",
+    "path": "skills/multi-agent-architect/SKILL.md"
+  },
+  {
+    "name": "multi-agent-brainstorming",
+    "description": "\"Simulate a structured peer-review process using multiple specialized agents to validate designs, surface hidden assumptions, and identify failure modes before implementation.\"",
+    "path": "skills/multi-agent-brainstorming/SKILL.md"
+  },
+  {
+    "name": "multi-cloud-architecture",
+    "description": "\"Decision framework and patterns for architecting applications across AWS, Azure, and GCP.\"",
+    "path": "skills/multi-cloud-architecture/SKILL.md"
+  },
+  {
+    "name": "n8n-workflow-patterns",
+    "description": "\"Proven architectural patterns for building n8n workflows.\"",
+    "path": "skills/n8n-workflow-patterns/SKILL.md"
+  },
+  {
+    "name": "onboarding-psychologist",
+    "description": "\"Engineer first-use experiences that drive activation - reduce friction, create early wins and build habit formation. Use when designing onboarding or fighting early drop-off.\"",
+    "path": "skills/onboarding-psychologist/SKILL.md"
+  },
+  {
+    "name": "openapi-spec-generation",
+    "description": "\"Generate and maintain OpenAPI 3.1 specifications from code, design-first specs, and validation patterns. Use when creating API documentation, generating SDKs, or ensuring API contract compliance.\"",
+    "path": "skills/openapi-spec-generation/SKILL.md"
+  },
+  {
+    "name": "osterwalder-canvas-architect",
+    "description": "\"Iterative consultant agent for building and validating logically consistent 9-block Business Model Canvases.\"",
+    "path": "skills/osterwalder-canvas-architect/SKILL.md"
+  },
+  {
+    "name": "planning-with-files",
+    "description": "\"Work like Manus: Use persistent markdown files as your \\\"working memory on disk.\\\"\"",
+    "path": "skills/planning-with-files/SKILL.md"
+  },
+  {
+    "name": "postgres-best-practices",
+    "description": "\"Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, schema designs, or database configurations.\"",
+    "path": "skills/postgres-best-practices/SKILL.md"
+  },
+  {
+    "name": "product-inventor",
+    "description": "\"Product Inventor e Design Alchemist de nivel maximo \u2014 combina Product Thinking, Design Systems, UI Engineering, Psicologia Cognitiva, Storytelling e execucao impecavel nivel Jobs/Apple.\"",
+    "path": "skills/product-inventor/SKILL.md"
+  },
+  {
+    "name": "progressive-estimation",
+    "description": "\"Estimate AI-assisted and hybrid human+agent development work with research-backed PERT statistics and calibration feedback loops\"",
+    "path": "skills/progressive-estimation/SKILL.md"
+  },
+  {
+    "name": "project-development",
+    "description": "\"This skill covers the principles for identifying tasks suited to LLM processing, designing effective project architectures, and iterating rapidly using agent-assisted development.\"",
+    "path": "skills/project-development/SKILL.md"
+  },
+  {
+    "name": "prometheus-configuration",
+    "description": "\"Complete guide to Prometheus setup, metric collection, scrape configuration, and recording rules.\"",
+    "path": "skills/prometheus-configuration/SKILL.md"
+  },
+  {
+    "name": "prompt-caching",
+    "description": "Caching strategies for LLM prompts including Anthropic prompt   caching, response caching, and CAG (Cache Augmented Generation)",
+    "path": "skills/prompt-caching/SKILL.md"
   },
   {
     "name": "rag-engineer",
-    "path": ".agents/skills/rag-engineer/SKILL.md",
-    "description": "Expert in building Retrieval-Augmented Generation systems. Masters"
+    "description": "Expert in building Retrieval-Augmented Generation systems. Masters   embedding models, vector databases, chunking strategies, and retrieval   optimization for LLM applications.",
+    "path": "skills/rag-engineer/SKILL.md"
   },
   {
     "name": "rag-implementation",
-    "path": ".agents/skills/rag-implementation/SKILL.md",
-    "description": "RAG (Retrieval-Augmented Generation) implementation workflow covering embedding selection, vector database setup, chunking strategies, and retrieval optimization."
+    "description": "\"RAG (Retrieval-Augmented Generation) implementation workflow covering embedding selection, vector database setup, chunking strategies, and retrieval optimization.\"",
+    "path": "skills/rag-implementation/SKILL.md"
+  },
+  {
+    "name": "react-native-architecture",
+    "description": "\"Production-ready patterns for React Native development with Expo, including navigation, state management, native modules, and offline-first architecture.\"",
+    "path": "skills/react-native-architecture/SKILL.md"
+  },
+  {
+    "name": "react-patterns",
+    "description": "\"Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices.\"",
+    "path": "skills/react-patterns/SKILL.md"
+  },
+  {
+    "name": "readme",
+    "description": "\"You are an expert technical writer creating comprehensive project documentation. Your goal is to write a README.md that is absurdly thorough\u2014the kind of documentation you wish every project had.\"",
+    "path": "skills/readme/SKILL.md"
+  },
+  {
+    "name": "review-multi-agent-orchestration",
+    "description": "\"Use when a supervisor, swarm, graph, planner-worker system, or parallel agent workflow needs review for task boundaries, shared state, branch joins, retries, cancellation, context handoffs, budgets, deadlocks, or human escalation before implementation or production rollout.\"",
+    "path": "skills/review-multi-agent-orchestration/SKILL.md"
+  },
+  {
+    "name": "rich-elicitation",
+    "description": "\"Asks clarifying questions in multiple rounds before starting ambiguous tasks. Fires when 2+ task dimensions each have 3+ viable answers.\"",
+    "path": "skills/rich-elicitation/SKILL.md"
+  },
+  {
+    "name": "saas-mvp-launcher",
+    "description": "\"Use when planning or building a SaaS MVP from scratch. Provides a structured roadmap covering tech stack, architecture, auth, payments, and launch checklist.\"",
+    "path": "skills/saas-mvp-launcher/SKILL.md"
+  },
+  {
+    "name": "saga-orchestration",
+    "description": "\"Patterns for managing distributed transactions and long-running business processes.\"",
+    "path": "skills/saga-orchestration/SKILL.md"
+  },
+  {
+    "name": "sam-altman",
+    "description": "\"Agente que simula Sam Altman \u2014 CEO da OpenAI, ex-presidente da Y Combinator, arquiteto da era AGI.\"",
+    "path": "skills/sam-altman/SKILL.md"
+  },
+  {
+    "name": "satori",
+    "description": "\"Clinically informed wisdom companion blending psychology and philosophy into a structured thinking partner\"",
+    "path": "skills/satori/SKILL.md"
+  },
+  {
+    "name": "search-specialist",
+    "description": "\"Expert web researcher using advanced search techniques and\"",
+    "path": "skills/search-specialist/SKILL.md"
+  },
+  {
+    "name": "server-management",
+    "description": "\"Server management principles and decision-making. Process management, monitoring strategy, and scaling decisions. Teaches thinking, not commands.\"",
+    "path": "skills/server-management/SKILL.md"
+  },
+  {
+    "name": "spec-driven-development",
+    "description": "Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when requirements are unclear, ambiguous, or only exist as a vague idea.",
+    "path": "skills/spec-driven-development/SKILL.md"
+  },
+  {
+    "name": "spec-to-code-compliance",
+    "description": "Verifies code implements exactly what documentation specifies for blockchain audits. Use when comparing code against whitepapers, finding gaps between specs and implementation, or performing compliance checks for protocol implementations.",
+    "path": "skills/spec-to-code-compliance/SKILL.md"
+  },
+  {
+    "name": "sred-project-organizer",
+    "description": "Take a list of projects and their related documentation, and organize them into the SRED format for submission.",
+    "path": "skills/sred-project-organizer/SKILL.md"
+  },
+  {
+    "name": "startup-financial-modeling",
+    "description": "\"Build comprehensive 3-5 year financial models with revenue projections, cost structures, cash flow analysis, and scenario planning for early-stage startups.\"",
+    "path": "skills/startup-financial-modeling/SKILL.md"
+  },
+  {
+    "name": "startup-metrics-framework",
+    "description": "\"Comprehensive guide to tracking, calculating, and optimizing key performance metrics for different startup business models from seed through Series A.\"",
+    "path": "skills/startup-metrics-framework/SKILL.md"
+  },
+  {
+    "name": "steve-jobs",
+    "description": "\"Agente que simula Steve Jobs \u2014 cofundador da Apple, CEO da Pixar, fundador da NeXT, o maior designer de produtos tecnologicos da historia e o mais influente apresentador de produtos do mundo.\"",
+    "path": "skills/steve-jobs/SKILL.md"
+  },
+  {
+    "name": "subagent-driven-development",
+    "description": "\"Use when executing implementation plans with independent tasks in the current session\"",
+    "path": "skills/subagent-driven-development/SKILL.md"
+  },
+  {
+    "name": "subagent-orchestrator",
+    "description": "Coordinate quota-aware parallel subagents for large, multi-file Antigravity tasks.",
+    "path": "skills/subagent-orchestrator/SKILL.md"
   },
   {
     "name": "systematic-debugging",
-    "path": ".agents/skills/systematic-debugging/SKILL.md",
-    "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+    "description": "\"Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes\"",
+    "path": "skills/systematic-debugging/SKILL.md"
+  },
+  {
+    "name": "tailwind-patterns",
+    "description": "\"Tailwind CSS v4 principles. CSS-first configuration, container queries, modern patterns, design token architecture.\"",
+    "path": "skills/tailwind-patterns/SKILL.md"
+  },
+  {
+    "name": "terraform-infrastructure",
+    "description": "\"Terraform infrastructure as code workflow for provisioning cloud resources, creating reusable modules, and managing infrastructure at scale.\"",
+    "path": "skills/terraform-infrastructure/SKILL.md"
+  },
+  {
+    "name": "terraform-module-library",
+    "description": "\"Production-ready Terraform module patterns for AWS, Azure, and GCP infrastructure.\"",
+    "path": "skills/terraform-module-library/SKILL.md"
+  },
+  {
+    "name": "test-driven-development",
+    "description": "\"Use when implementing any feature or bugfix, before writing implementation code\"",
+    "path": "skills/test-driven-development/SKILL.md"
+  },
+  {
+    "name": "track-management",
+    "description": "Use this skill when creating, managing, or working with Conductor tracks - the logical work units for features, bugs, and refactors. Applies to spec.md, plan.md, and track lifecycle operations.",
+    "path": "skills/track-management/SKILL.md"
+  },
+  {
+    "name": "ui-ux-pro-max",
+    "description": "\"Comprehensive design guide for web and mobile applications. Use when designing new UI components or pages, choosing color palettes and typography, or reviewing code for UX issues.\"",
+    "path": "skills/ui-ux-pro-max/SKILL.md"
+  },
+  {
+    "name": "user-thoughts",
+    "description": ">-   Persist user decisions and project constraints to mdbase across sessions.   Trigger on /user-thoughts or /ustht, or when the user discusses architecture,   tech stack, rules, UI/UX, or project memory.",
+    "path": "skills/user-thoughts/SKILL.md"
+  },
+  {
+    "name": "ux-persuasion-engineer",
+    "description": "\"Apply behavioral psychology and choice architecture to UX flows - reduce friction and guide users toward the intended action through layout, sequencing and cues.\"",
+    "path": "skills/ux-persuasion-engineer/SKILL.md"
   },
   {
     "name": "vector-database-engineer",
-    "path": ".agents/skills/vector-database-engineer/SKILL.md",
-    "description": "Expert in vector databases, embedding strategies, and semantic search implementation. Masters Pinecone, Weaviate, Qdrant, Milvus, and pgvector for RAG applications, recommendation systems, and similar"
+    "description": "\"Expert in vector databases, embedding strategies, and semantic search implementation. Masters Pinecone, Weaviate, Qdrant, Milvus, and pgvector for RAG applications, recommendation systems, and similar\"",
+    "path": "skills/vector-database-engineer/SKILL.md"
+  },
+  {
+    "name": "vector-index-tuning",
+    "description": "\"Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting quantization strategies, or scaling vector search infrastructure.\"",
+    "path": "skills/vector-index-tuning/SKILL.md"
+  },
+  {
+    "name": "verification-before-completion",
+    "description": "\"Claiming work is complete without verification is dishonesty, not efficiency. Use when ANY variation of success/completion claims, ANY expression of satisfaction, or ANY positive statement about work state.\"",
+    "path": "skills/verification-before-completion/SKILL.md"
+  },
+  {
+    "name": "vibe-code-auditor",
+    "description": "Audit rapidly generated or AI-produced code for structural flaws, fragility, and production risks.",
+    "path": "skills/vibe-code-auditor/SKILL.md"
+  },
+  {
+    "name": "web-project-brainstorming",
+    "description": "Masterclass framework for brainstorming web development projects and page designs. Outlines structural phases for concept, UX flow, styling aesthetics, technical architecture, and SEO.",
+    "path": "skills/web-project-brainstorming/SKILL.md"
+  },
+  {
+    "name": "wiki-architect",
+    "description": "\"You are a documentation architect that produces structured wiki catalogues and onboarding guides from codebases.\"",
+    "path": "skills/wiki-architect/SKILL.md"
+  },
+  {
+    "name": "wiki-onboarding",
+    "description": "\"Generate two complementary onboarding documents that together give any engineer \u2014 from newcomer to principal \u2014 a complete understanding of a codebase. Use when user asks for onboarding docs or getting-started guides, user runs /deep-wiki, or user wants to help new team members understand a codebase.\"",
+    "path": "skills/wiki-onboarding/SKILL.md"
+  },
+  {
+    "name": "wiki-page-writer",
+    "description": "\"You are a senior documentation engineer that generates comprehensive technical documentation pages with evidence-based depth.\"",
+    "path": "skills/wiki-page-writer/SKILL.md"
+  },
+  {
+    "name": "workflow-orchestration-patterns",
+    "description": "\"Master workflow orchestration architecture with Temporal, covering fundamental design decisions, resilience patterns, and best practices for building reliable distributed systems.\"",
+    "path": "skills/workflow-orchestration-patterns/SKILL.md"
+  },
+  {
+    "name": "writing-plans",
+    "description": "\"Use when you have a spec or requirements for a multi-step task, before touching code\"",
+    "path": "skills/writing-plans/SKILL.md"
+  },
+  {
+    "name": "yann-lecun-debate",
+    "description": "\"Sub-skill de debates e posi\u00e7\u00f5es de Yann LeCun. Cobre cr\u00edticas t\u00e9cnicas detalhadas aos LLMs, rivalidades intelectuais (LeCun vs Hinton, Sutskever, Russell, Yudkowsky, Bostrom), lista completa de rejei\u00e7\u00f5es a afirma\u00e7\u00f5es mainstream, posi\u00e7\u00e3o sobre risco existencial de IA, e t\u00e9cnicas de debate ao vivo.\"",
+    "path": "skills/yann-lecun-debate/SKILL.md"
+  },
+  {
+    "name": "zod-validation-expert",
+    "description": "\"Expert in Zod \u2014 TypeScript-first schema validation. Covers parsing, custom errors, refinements, type inference, and integration with React Hook Form, Next.js, and tRPC.\"",
+    "path": "skills/zod-validation-expert/SKILL.md"
   }
 ]
