@@ -30,3 +30,8 @@ out/
 # MCP Server local data & LanceDB vector store
 data/
 **/data/
+
+# Task Ledger — Histórico de Tarefas Locais
+.tasks/records/*
+!.tasks/records/.gitkeep
+
