@@ -1,39 +1,37 @@
-# ───────────────────────────────────────────────
-# Node
-# ───────────────────────────────────────────────
-node_modules/
-localhost-sequential-thinking/node_modules/
-
-# Build artifacts — removidos para forçar build local limpo
-# Se quiser manter o dist versionado, comente as linhas abaixo
-# localhost-sequential-thinking/dist/
-
-# LanceDB e memórias — dados locais, nunca versionar
-localhost-sequential-thinking/data/
-
-# ───────────────────────────────────────────────
-# Ambiente e segredos
-# ───────────────────────────────────────────────
-.env
-.env.local
-.env.*.local
-
-# ───────────────────────────────────────────────
-# Sistema operacional
-# ───────────────────────────────────────────────
+# OS
 .DS_Store
 Thumbs.db
 
-# ───────────────────────────────────────────────
-# IDEs e editores
-# ───────────────────────────────────────────────
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# ───────────────────────────────────────────────
 # Logs
-# ───────────────────────────────────────────────
 *.log
 npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Node / Dependencies
+node_modules/
+jspm_packages/
+
+# Builds & Outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env*.local
+.env.test
+.env.production
+
+# MCP Server local data & LanceDB vector store
+data/
+**/data/
+
+# Task Ledger — Histórico de Tarefas Locais
+.tasks/records/*
+!.tasks/records/.gitkeep
+

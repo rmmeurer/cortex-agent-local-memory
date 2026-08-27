@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "localhost-sequential-thinking": {
+      "command": "node",
+      "args": ["./dist/index.js"],
+      "env": {
+        "DATA_DIR": "./data"
+      }
+    }
+  }
+}
