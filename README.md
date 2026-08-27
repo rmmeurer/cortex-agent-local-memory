@@ -1,4 +1,4 @@
-# 🚀 Repositório Template — Agente de IA com MCP Persistente
+# 🧠 Cortex Agent Local Memory — Repositório Template
 
 Um repositório template de alto desempenho projetado para acelerar o desenvolvimento de novos projetos com **Agentes de IA**, integrando **Servidor MCP Local de Memória Persistente**, **Catálogo de Skills**, **Governança de ADRs** e **Subsistema de Histórico de Tarefas**.
 
